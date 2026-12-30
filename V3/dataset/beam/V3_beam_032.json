@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_032",
+  "category": "beam",
+  "concept": "Split ladder + Scissor frame",
+  "volume_mm3": 93081.888,
+  "triangles": 2404,
+  "plan_novelty": 0.3042,
+  "cheek": 1,
+  "step": "dataset/beam/V3_beam_032.step",
+  "stl": "dataset/beam/V3_beam_032.stl",
+  "sketch": "Sketches/V3_beam_032.svg",
+  "plan": "Plans/V3_beam_032.json"
+}

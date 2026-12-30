@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_036",
+  "category": "block",
+  "concept": "Portal block + Cast elbow",
+  "volume_mm3": 98456.026,
+  "triangles": 2272,
+  "plan_novelty": 0.19743,
+  "cheek": 2,
+  "step": "dataset/block/V3_block_036.step",
+  "stl": "dataset/block/V3_block_036.stl",
+  "sketch": "Sketches/V3_block_036.svg",
+  "plan": "Plans/V3_block_036.json"
+}

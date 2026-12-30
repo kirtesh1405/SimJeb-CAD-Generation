@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_118",
+  "category": "butterfly",
+  "concept": "Reverse sweep + Fan lobes",
+  "volume_mm3": 81713.324,
+  "triangles": 2320,
+  "plan_novelty": 0.18393,
+  "cheek": 7,
+  "step": "dataset/butterfly/V3_butterfly_118.step",
+  "stl": "dataset/butterfly/V3_butterfly_118.stl",
+  "sketch": "Sketches/V3_butterfly_118.svg",
+  "plan": "Plans/V3_butterfly_118.json"
+}

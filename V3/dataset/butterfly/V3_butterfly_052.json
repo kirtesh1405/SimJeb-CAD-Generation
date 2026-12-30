@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_052",
+  "category": "butterfly",
+  "concept": "Tied waist + Four petals",
+  "volume_mm3": 71251.811,
+  "triangles": 2268,
+  "plan_novelty": 0.21527,
+  "cheek": 7,
+  "step": "dataset/butterfly/V3_butterfly_052.step",
+  "stl": "dataset/butterfly/V3_butterfly_052.stl",
+  "sketch": "Sketches/V3_butterfly_052.svg",
+  "plan": "Plans/V3_butterfly_052.json"
+}

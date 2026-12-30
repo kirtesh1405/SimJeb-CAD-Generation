@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_032",
+  "category": "other",
+  "concept": "Lightning + Cross lattice",
+  "volume_mm3": 95876.508,
+  "triangles": 2268,
+  "plan_novelty": 0.32982,
+  "cheek": 6,
+  "step": "dataset/other/V3_other_032.step",
+  "stl": "dataset/other/V3_other_032.stl",
+  "sketch": "Sketches/V3_other_032.svg",
+  "plan": "Plans/V3_other_032.json"
+}

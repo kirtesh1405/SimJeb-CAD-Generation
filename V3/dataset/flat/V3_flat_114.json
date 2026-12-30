@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_114",
+  "category": "flat",
+  "concept": "Swept blade + Study 22",
+  "volume_mm3": 87150.823,
+  "triangles": 2288,
+  "plan_novelty": 0.15257,
+  "cheek": 2,
+  "step": "dataset/flat/V3_flat_114.step",
+  "stl": "dataset/flat/V3_flat_114.stl",
+  "sketch": "Sketches/V3_flat_114.svg",
+  "plan": "Plans/V3_flat_114.json"
+}

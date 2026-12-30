@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_036",
+  "category": "other",
+  "concept": "Study 30 + Greek key",
+  "volume_mm3": 81422.723,
+  "triangles": 2392,
+  "plan_novelty": 0.32698,
+  "cheek": 5,
+  "step": "dataset/other/V3_other_036.step",
+  "stl": "dataset/other/V3_other_036.stl",
+  "sketch": "Sketches/V3_other_036.svg",
+  "plan": "Plans/V3_other_036.json"
+}

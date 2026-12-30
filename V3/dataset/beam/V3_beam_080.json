@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_080",
+  "category": "beam",
+  "concept": "Study 30 + Tied bow",
+  "volume_mm3": 76092.039,
+  "triangles": 2304,
+  "plan_novelty": 0.26589,
+  "cheek": 6,
+  "step": "dataset/beam/V3_beam_080.step",
+  "stl": "dataset/beam/V3_beam_080.stl",
+  "sketch": "Sketches/V3_beam_080.svg",
+  "plan": "Plans/V3_beam_080.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_117",
+  "category": "other",
+  "concept": "Polygon wheel + Cross lattice",
+  "volume_mm3": 79947.795,
+  "triangles": 2456,
+  "plan_novelty": 0.27817,
+  "cheek": 3,
+  "step": "dataset/other/V3_other_117.step",
+  "stl": "dataset/other/V3_other_117.stl",
+  "sketch": "Sketches/V3_other_117.svg",
+  "plan": "Plans/V3_other_117.json"
+}

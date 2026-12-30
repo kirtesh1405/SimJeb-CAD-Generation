@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_180",
+  "category": "flat",
+  "concept": "Study 25 + Study 26",
+  "volume_mm3": 84126.696,
+  "triangles": 2260,
+  "plan_novelty": 0.13058,
+  "cheek": 0,
+  "step": "dataset/flat/V3_flat_180.step",
+  "stl": "dataset/flat/V3_flat_180.stl",
+  "sketch": "Sketches/V3_flat_180.svg",
+  "plan": "Plans/V3_flat_180.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_032",
+  "category": "arch",
+  "concept": "Long gallery + Bent arch",
+  "volume_mm3": 93526.895,
+  "triangles": 2488,
+  "plan_novelty": 0.22903,
+  "cheek": 4,
+  "step": "dataset/arch/V3_arch_032.step",
+  "stl": "dataset/arch/V3_arch_032.stl",
+  "sketch": "Sketches/V3_arch_032.svg",
+  "plan": "Plans/V3_arch_032.json"
+}

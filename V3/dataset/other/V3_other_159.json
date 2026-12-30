@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_159",
+  "category": "other",
+  "concept": "Orbit + Windmill",
+  "volume_mm3": 84329.249,
+  "triangles": 2412,
+  "plan_novelty": 0.26526,
+  "cheek": 5,
+  "step": "dataset/other/V3_other_159.step",
+  "stl": "dataset/other/V3_other_159.stl",
+  "sketch": "Sketches/V3_other_159.svg",
+  "plan": "Plans/V3_other_159.json"
+}

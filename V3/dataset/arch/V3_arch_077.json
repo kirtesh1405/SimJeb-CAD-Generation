@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_077",
+  "category": "arch",
+  "concept": "Low bow + Study 29",
+  "volume_mm3": 105241.763,
+  "triangles": 2396,
+  "plan_novelty": 0.19154,
+  "cheek": 3,
+  "step": "dataset/arch/V3_arch_077.step",
+  "stl": "dataset/arch/V3_arch_077.stl",
+  "sketch": "Sketches/V3_arch_077.svg",
+  "plan": "Plans/V3_arch_077.json"
+}

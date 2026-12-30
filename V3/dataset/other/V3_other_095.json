@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_095",
+  "category": "other",
+  "concept": "Trefoil + Chain drive",
+  "volume_mm3": 90156.68,
+  "triangles": 2552,
+  "plan_novelty": 0.28604,
+  "cheek": 2,
+  "step": "dataset/other/V3_other_095.step",
+  "stl": "dataset/other/V3_other_095.stl",
+  "sketch": "Sketches/V3_other_095.svg",
+  "plan": "Plans/V3_other_095.json"
+}

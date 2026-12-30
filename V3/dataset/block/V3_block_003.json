@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_003",
+  "category": "block",
+  "concept": "Offset spine + Twin towers",
+  "volume_mm3": 124183.733,
+  "triangles": 2248,
+  "plan_novelty": 0.35133,
+  "cheek": 6,
+  "step": "dataset/block/V3_block_003.step",
+  "stl": "dataset/block/V3_block_003.stl",
+  "sketch": "Sketches/V3_block_003.svg",
+  "plan": "Plans/V3_block_003.json"
+}

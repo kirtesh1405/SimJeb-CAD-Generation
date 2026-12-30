@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_040",
+  "category": "flat",
+  "concept": "Stepped flange + Study 28",
+  "volume_mm3": 66458.057,
+  "triangles": 2308,
+  "plan_novelty": 0.20351,
+  "cheek": 1,
+  "step": "dataset/flat/V3_flat_040.step",
+  "stl": "dataset/flat/V3_flat_040.stl",
+  "sketch": "Sketches/V3_flat_040.svg",
+  "plan": "Plans/V3_flat_040.json"
+}

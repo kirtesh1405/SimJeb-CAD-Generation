@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_107",
+  "category": "flat",
+  "concept": "Study 22 + Crescent edge",
+  "volume_mm3": 79964.748,
+  "triangles": 2360,
+  "plan_novelty": 0.15531,
+  "cheek": 7,
+  "step": "dataset/flat/V3_flat_107.step",
+  "stl": "dataset/flat/V3_flat_107.stl",
+  "sketch": "Sketches/V3_flat_107.svg",
+  "plan": "Plans/V3_flat_107.json"
+}

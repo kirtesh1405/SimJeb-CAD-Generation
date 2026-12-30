@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_111",
+  "category": "arch",
+  "concept": "Forked apex + Saddle bridge",
+  "volume_mm3": 92834.798,
+  "triangles": 2524,
+  "plan_novelty": 0.17402,
+  "cheek": 4,
+  "step": "dataset/arch/V3_arch_111.step",
+  "stl": "dataset/arch/V3_arch_111.stl",
+  "sketch": "Sketches/V3_arch_111.svg",
+  "plan": "Plans/V3_arch_111.json"
+}

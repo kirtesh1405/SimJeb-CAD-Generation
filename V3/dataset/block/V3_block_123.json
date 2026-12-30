@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_123",
+  "category": "block",
+  "concept": "Split mass + Twin towers",
+  "volume_mm3": 125712.332,
+  "triangles": 2316,
+  "plan_novelty": 0.12876,
+  "cheek": 1,
+  "step": "dataset/block/V3_block_123.step",
+  "stl": "dataset/block/V3_block_123.stl",
+  "sketch": "Sketches/V3_block_123.svg",
+  "plan": "Plans/V3_block_123.json"
+}

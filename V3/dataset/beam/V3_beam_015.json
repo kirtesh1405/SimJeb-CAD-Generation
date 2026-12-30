@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_015",
+  "category": "beam",
+  "concept": "Dogleg pair + Offset mast",
+  "volume_mm3": 70047.119,
+  "triangles": 2292,
+  "plan_novelty": 0.347,
+  "cheek": 7,
+  "step": "dataset/beam/V3_beam_015.step",
+  "stl": "dataset/beam/V3_beam_015.stl",
+  "sketch": "Sketches/V3_beam_015.svg",
+  "plan": "Plans/V3_beam_015.json"
+}

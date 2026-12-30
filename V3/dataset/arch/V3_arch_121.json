@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_121",
+  "category": "arch",
+  "concept": "Study 23 + Split radius",
+  "volume_mm3": 77266.742,
+  "triangles": 2492,
+  "plan_novelty": 0.17157,
+  "cheek": 1,
+  "step": "dataset/arch/V3_arch_121.step",
+  "stl": "dataset/arch/V3_arch_121.stl",
+  "sketch": "Sketches/V3_arch_121.svg",
+  "plan": "Plans/V3_arch_121.json"
+}

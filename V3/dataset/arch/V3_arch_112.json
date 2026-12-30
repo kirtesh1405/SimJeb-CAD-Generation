@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_112",
+  "category": "arch",
+  "concept": "Study 28 + Study 29",
+  "volume_mm3": 92935.489,
+  "triangles": 2516,
+  "plan_novelty": 0.17387,
+  "cheek": 1,
+  "step": "dataset/arch/V3_arch_112.step",
+  "stl": "dataset/arch/V3_arch_112.stl",
+  "sketch": "Sketches/V3_arch_112.svg",
+  "plan": "Plans/V3_arch_112.json"
+}

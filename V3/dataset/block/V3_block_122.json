@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_122",
+  "category": "block",
+  "concept": "Split wedge + Offset spine",
+  "volume_mm3": 98409.065,
+  "triangles": 2284,
+  "plan_novelty": 0.12956,
+  "cheek": 1,
+  "step": "dataset/block/V3_block_122.step",
+  "stl": "dataset/block/V3_block_122.stl",
+  "sketch": "Sketches/V3_block_122.svg",
+  "plan": "Plans/V3_block_122.json"
+}

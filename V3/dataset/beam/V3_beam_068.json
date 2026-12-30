@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_068",
+  "category": "beam",
+  "concept": "Diamond bridge + Woven rails",
+  "volume_mm3": 77377.811,
+  "triangles": 2312,
+  "plan_novelty": 0.27105,
+  "cheek": 2,
+  "step": "dataset/beam/V3_beam_068.step",
+  "stl": "dataset/beam/V3_beam_068.stl",
+  "sketch": "Sketches/V3_beam_068.svg",
+  "plan": "Plans/V3_beam_068.json"
+}

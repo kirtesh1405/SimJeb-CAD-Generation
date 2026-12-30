@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_112",
+  "category": "butterfly",
+  "concept": "Fan lobes + Wing veins",
+  "volume_mm3": 80024.898,
+  "triangles": 2356,
+  "plan_novelty": 0.18737,
+  "cheek": 1,
+  "step": "dataset/butterfly/V3_butterfly_112.step",
+  "stl": "dataset/butterfly/V3_butterfly_112.stl",
+  "sketch": "Sketches/V3_butterfly_112.svg",
+  "plan": "Plans/V3_butterfly_112.json"
+}

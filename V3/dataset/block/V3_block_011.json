@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_011",
+  "category": "block",
+  "concept": "Twin trenches + Central pier",
+  "volume_mm3": 155842.054,
+  "triangles": 2284,
+  "plan_novelty": 0.2625,
+  "cheek": 6,
+  "step": "dataset/block/V3_block_011.step",
+  "stl": "dataset/block/V3_block_011.stl",
+  "sketch": "Sketches/V3_block_011.svg",
+  "plan": "Plans/V3_block_011.json"
+}

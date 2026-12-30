@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_161",
+  "category": "arch",
+  "concept": "Saddle bridge + High shoulder",
+  "volume_mm3": 104666.901,
+  "triangles": 2380,
+  "plan_novelty": 0.15672,
+  "cheek": 0,
+  "step": "dataset/arch/V3_arch_161.step",
+  "stl": "dataset/arch/V3_arch_161.stl",
+  "sketch": "Sketches/V3_arch_161.svg",
+  "plan": "Plans/V3_arch_161.json"
+}

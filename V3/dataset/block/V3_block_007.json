@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_007",
+  "category": "block",
+  "concept": "Study 28 + Portal block",
+  "volume_mm3": 99689.927,
+  "triangles": 2380,
+  "plan_novelty": 0.29693,
+  "cheek": 3,
+  "step": "dataset/block/V3_block_007.step",
+  "stl": "dataset/block/V3_block_007.stl",
+  "sketch": "Sketches/V3_block_007.svg",
+  "plan": "Plans/V3_block_007.json"
+}

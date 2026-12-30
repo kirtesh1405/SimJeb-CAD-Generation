@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_190",
+  "category": "arch",
+  "concept": "Study 29 + Stepped crown",
+  "volume_mm3": 86776.391,
+  "triangles": 2524,
+  "plan_novelty": 0.15022,
+  "cheek": 6,
+  "step": "dataset/arch/V3_arch_190.step",
+  "stl": "dataset/arch/V3_arch_190.stl",
+  "sketch": "Sketches/V3_arch_190.svg",
+  "plan": "Plans/V3_arch_190.json"
+}

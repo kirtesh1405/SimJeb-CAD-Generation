@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_072",
+  "category": "flat",
+  "concept": "Hexagonal deck + Study 29",
+  "volume_mm3": 84882.387,
+  "triangles": 2300,
+  "plan_novelty": 0.17368,
+  "cheek": 6,
+  "step": "dataset/flat/V3_flat_072.step",
+  "stl": "dataset/flat/V3_flat_072.stl",
+  "sketch": "Sketches/V3_flat_072.svg",
+  "plan": "Plans/V3_flat_072.json"
+}

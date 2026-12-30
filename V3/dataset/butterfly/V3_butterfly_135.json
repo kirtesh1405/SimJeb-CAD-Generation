@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_135",
+  "category": "butterfly",
+  "concept": "Reverse sweep + Study 28",
+  "volume_mm3": 75045.277,
+  "triangles": 2312,
+  "plan_novelty": 0.17825,
+  "cheek": 4,
+  "step": "dataset/butterfly/V3_butterfly_135.step",
+  "stl": "dataset/butterfly/V3_butterfly_135.stl",
+  "sketch": "Sketches/V3_butterfly_135.svg",
+  "plan": "Plans/V3_butterfly_135.json"
+}

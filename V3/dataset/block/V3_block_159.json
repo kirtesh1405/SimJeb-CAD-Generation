@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_159",
+  "category": "block",
+  "concept": "Tapered buttress + Helical step",
+  "volume_mm3": 121115.001,
+  "triangles": 2292,
+  "plan_novelty": 0.1166,
+  "cheek": 6,
+  "step": "dataset/block/V3_block_159.step",
+  "stl": "dataset/block/V3_block_159.stl",
+  "sketch": "Sketches/V3_block_159.svg",
+  "plan": "Plans/V3_block_159.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_091",
+  "category": "arch",
+  "concept": "Flying buttress + Study 30",
+  "volume_mm3": 88789.104,
+  "triangles": 2394,
+  "plan_novelty": 0.18102,
+  "cheek": 5,
+  "step": "dataset/arch/V3_arch_091.step",
+  "stl": "dataset/arch/V3_arch_091.stl",
+  "sketch": "Sketches/V3_arch_091.svg",
+  "plan": "Plans/V3_arch_091.json"
+}

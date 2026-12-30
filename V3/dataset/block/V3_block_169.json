@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_169",
+  "category": "block",
+  "concept": "Cast elbow + Split wedge",
+  "volume_mm3": 114885.04,
+  "triangles": 2248,
+  "plan_novelty": 0.11264,
+  "cheek": 6,
+  "step": "dataset/block/V3_block_169.step",
+  "stl": "dataset/block/V3_block_169.stl",
+  "sketch": "Sketches/V3_block_169.svg",
+  "plan": "Plans/V3_block_169.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_050",
+  "category": "butterfly",
+  "concept": "Split feathers + Flared delta",
+  "volume_mm3": 77930.867,
+  "triangles": 2308,
+  "plan_novelty": 0.21581,
+  "cheek": 5,
+  "step": "dataset/butterfly/V3_butterfly_050.step",
+  "stl": "dataset/butterfly/V3_butterfly_050.stl",
+  "sketch": "Sketches/V3_butterfly_050.svg",
+  "plan": "Plans/V3_butterfly_050.json"
+}

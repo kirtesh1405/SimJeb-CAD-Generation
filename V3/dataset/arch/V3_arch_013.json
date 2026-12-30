@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_013",
+  "category": "arch",
+  "concept": "Study 29 + Double hump",
+  "volume_mm3": 98955.004,
+  "triangles": 2572,
+  "plan_novelty": 0.27317,
+  "cheek": 6,
+  "step": "dataset/arch/V3_arch_013.step",
+  "stl": "dataset/arch/V3_arch_013.stl",
+  "sketch": "Sketches/V3_arch_013.svg",
+  "plan": "Plans/V3_arch_013.json"
+}

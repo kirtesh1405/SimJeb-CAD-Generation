@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_087",
+  "category": "arch",
+  "concept": "Ribbed shell + Center keel",
+  "volume_mm3": 93072.062,
+  "triangles": 2440,
+  "plan_novelty": 0.18352,
+  "cheek": 5,
+  "step": "dataset/arch/V3_arch_087.step",
+  "stl": "dataset/arch/V3_arch_087.stl",
+  "sketch": "Sketches/V3_arch_087.svg",
+  "plan": "Plans/V3_arch_087.json"
+}

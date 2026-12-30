@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_075",
+  "category": "other",
+  "concept": "Infinity + Cross lattice",
+  "volume_mm3": 81006.711,
+  "triangles": 2508,
+  "plan_novelty": 0.29692,
+  "cheek": 2,
+  "step": "dataset/other/V3_other_075.step",
+  "stl": "dataset/other/V3_other_075.stl",
+  "sketch": "Sketches/V3_other_075.svg",
+  "plan": "Plans/V3_other_075.json"
+}

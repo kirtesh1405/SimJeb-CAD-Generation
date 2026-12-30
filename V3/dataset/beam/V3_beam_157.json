@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_157",
+  "category": "beam",
+  "concept": "Outrigger + Study 21",
+  "volume_mm3": 77872.004,
+  "triangles": 2284,
+  "plan_novelty": 0.22886,
+  "cheek": 5,
+  "step": "dataset/beam/V3_beam_157.step",
+  "stl": "dataset/beam/V3_beam_157.stl",
+  "sketch": "Sketches/V3_beam_157.svg",
+  "plan": "Plans/V3_beam_157.json"
+}

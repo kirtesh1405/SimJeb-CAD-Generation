@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_010",
+  "category": "other",
+  "concept": "Offset halo + Pinwheel",
+  "volume_mm3": 73409.117,
+  "triangles": 2424,
+  "plan_novelty": 0.37494,
+  "cheek": 2,
+  "step": "dataset/other/V3_other_010.step",
+  "stl": "dataset/other/V3_other_010.stl",
+  "sketch": "Sketches/V3_other_010.svg",
+  "plan": "Plans/V3_other_010.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_057",
+  "category": "beam",
+  "concept": "Study 29 + Diamond bridge",
+  "volume_mm3": 72085.225,
+  "triangles": 2288,
+  "plan_novelty": 0.28043,
+  "cheek": 4,
+  "step": "dataset/beam/V3_beam_057.step",
+  "stl": "dataset/beam/V3_beam_057.stl",
+  "sketch": "Sketches/V3_beam_057.svg",
+  "plan": "Plans/V3_beam_057.json"
+}

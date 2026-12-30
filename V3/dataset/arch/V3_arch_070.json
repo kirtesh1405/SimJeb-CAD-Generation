@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_070",
+  "category": "arch",
+  "concept": "Flying buttress + Open arcade",
+  "volume_mm3": 85458.073,
+  "triangles": 2524,
+  "plan_novelty": 0.19422,
+  "cheek": 1,
+  "step": "dataset/arch/V3_arch_070.step",
+  "stl": "dataset/arch/V3_arch_070.stl",
+  "sketch": "Sketches/V3_arch_070.svg",
+  "plan": "Plans/V3_arch_070.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_047",
+  "category": "block",
+  "concept": "Double terrace + Study 25",
+  "volume_mm3": 108465.152,
+  "triangles": 2292,
+  "plan_novelty": 0.18299,
+  "cheek": 0,
+  "step": "dataset/block/V3_block_047.step",
+  "stl": "dataset/block/V3_block_047.stl",
+  "sketch": "Sketches/V3_block_047.svg",
+  "plan": "Plans/V3_block_047.json"
+}

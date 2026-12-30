@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_074",
+  "category": "arch",
+  "concept": "Sawtooth bridge + Low bow",
+  "volume_mm3": 91562.493,
+  "triangles": 2468,
+  "plan_novelty": 0.19171,
+  "cheek": 7,
+  "step": "dataset/arch/V3_arch_074.step",
+  "stl": "dataset/arch/V3_arch_074.stl",
+  "sketch": "Sketches/V3_arch_074.svg",
+  "plan": "Plans/V3_arch_074.json"
+}

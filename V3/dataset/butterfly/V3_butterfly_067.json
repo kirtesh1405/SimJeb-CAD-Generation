@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_067",
+  "category": "butterfly",
+  "concept": "Two stage wing + Four petals",
+  "volume_mm3": 82697.606,
+  "triangles": 2280,
+  "plan_novelty": 0.20321,
+  "cheek": 4,
+  "step": "dataset/butterfly/V3_butterfly_067.step",
+  "stl": "dataset/butterfly/V3_butterfly_067.stl",
+  "sketch": "Sketches/V3_butterfly_067.svg",
+  "plan": "Plans/V3_butterfly_067.json"
+}

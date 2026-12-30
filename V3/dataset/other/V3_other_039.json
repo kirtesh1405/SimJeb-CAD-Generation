@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_039",
+  "category": "other",
+  "concept": "Infinity + Twin oars",
+  "volume_mm3": 71516.615,
+  "triangles": 2484,
+  "plan_novelty": 0.32569,
+  "cheek": 4,
+  "step": "dataset/other/V3_other_039.step",
+  "stl": "dataset/other/V3_other_039.stl",
+  "sketch": "Sketches/V3_other_039.svg",
+  "plan": "Plans/V3_other_039.json"
+}

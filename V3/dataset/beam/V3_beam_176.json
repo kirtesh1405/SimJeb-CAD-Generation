@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_176",
+  "category": "beam",
+  "concept": "Dogleg pair + Diamond bridge",
+  "volume_mm3": 77382.445,
+  "triangles": 2244,
+  "plan_novelty": 0.22393,
+  "cheek": 3,
+  "step": "dataset/beam/V3_beam_176.step",
+  "stl": "dataset/beam/V3_beam_176.stl",
+  "sketch": "Sketches/V3_beam_176.svg",
+  "plan": "Plans/V3_beam_176.json"
+}

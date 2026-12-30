@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_052",
+  "category": "block",
+  "concept": "Study 28 + Bastion",
+  "volume_mm3": 134537.097,
+  "triangles": 2348,
+  "plan_novelty": 0.1702,
+  "cheek": 1,
+  "step": "dataset/block/V3_block_052.step",
+  "stl": "dataset/block/V3_block_052.stl",
+  "sketch": "Sketches/V3_block_052.svg",
+  "plan": "Plans/V3_block_052.json"
+}

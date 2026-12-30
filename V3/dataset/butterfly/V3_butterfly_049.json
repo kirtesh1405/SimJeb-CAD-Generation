@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_049",
+  "category": "butterfly",
+  "concept": "Study 25 + Fan lobes",
+  "volume_mm3": 78663.911,
+  "triangles": 2332,
+  "plan_novelty": 0.21634,
+  "cheek": 2,
+  "step": "dataset/butterfly/V3_butterfly_049.step",
+  "stl": "dataset/butterfly/V3_butterfly_049.stl",
+  "sketch": "Sketches/V3_butterfly_049.svg",
+  "plan": "Plans/V3_butterfly_049.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_124",
+  "category": "other",
+  "concept": "Twin oars + Study 26",
+  "volume_mm3": 72872.598,
+  "triangles": 2412,
+  "plan_novelty": 0.27625,
+  "cheek": 3,
+  "step": "dataset/other/V3_other_124.step",
+  "stl": "dataset/other/V3_other_124.stl",
+  "sketch": "Sketches/V3_other_124.svg",
+  "plan": "Plans/V3_other_124.json"
+}

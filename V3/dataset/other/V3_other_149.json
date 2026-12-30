@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_149",
+  "category": "other",
+  "concept": "Lightning + Study 29",
+  "volume_mm3": 83524.419,
+  "triangles": 2388,
+  "plan_novelty": 0.26845,
+  "cheek": 3,
+  "step": "dataset/other/V3_other_149.step",
+  "stl": "dataset/other/V3_other_149.stl",
+  "sketch": "Sketches/V3_other_149.svg",
+  "plan": "Plans/V3_other_149.json"
+}

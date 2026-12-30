@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_044",
+  "category": "block",
+  "concept": "Cast elbow + Central pier",
+  "volume_mm3": 106940.934,
+  "triangles": 2240,
+  "plan_novelty": 0.18453,
+  "cheek": 0,
+  "step": "dataset/block/V3_block_044.step",
+  "stl": "dataset/block/V3_block_044.stl",
+  "sketch": "Sketches/V3_block_044.svg",
+  "plan": "Plans/V3_block_044.json"
+}

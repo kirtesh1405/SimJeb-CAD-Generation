@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_044",
+  "category": "beam",
+  "concept": "Dogleg pair + Warren truss",
+  "volume_mm3": 75070.233,
+  "triangles": 2302,
+  "plan_novelty": 0.29297,
+  "cheek": 4,
+  "step": "dataset/beam/V3_beam_044.step",
+  "stl": "dataset/beam/V3_beam_044.stl",
+  "sketch": "Sketches/V3_beam_044.svg",
+  "plan": "Plans/V3_beam_044.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_136",
+  "category": "other",
+  "concept": "Infinity + Planetary",
+  "volume_mm3": 71382.016,
+  "triangles": 2644,
+  "plan_novelty": 0.27326,
+  "cheek": 7,
+  "step": "dataset/other/V3_other_136.step",
+  "stl": "dataset/other/V3_other_136.stl",
+  "sketch": "Sketches/V3_other_136.svg",
+  "plan": "Plans/V3_other_136.json"
+}

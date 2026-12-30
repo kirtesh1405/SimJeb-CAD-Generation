@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_065",
+  "category": "block",
+  "concept": "Portal block + Diagonal ridge",
+  "volume_mm3": 130732.393,
+  "triangles": 2244,
+  "plan_novelty": 0.16075,
+  "cheek": 0,
+  "step": "dataset/block/V3_block_065.step",
+  "stl": "dataset/block/V3_block_065.stl",
+  "sketch": "Sketches/V3_block_065.svg",
+  "plan": "Plans/V3_block_065.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_011",
+  "category": "arch",
+  "concept": "Low bow + Open arcade",
+  "volume_mm3": 98460.678,
+  "triangles": 2568,
+  "plan_novelty": 0.28394,
+  "cheek": 1,
+  "step": "dataset/arch/V3_arch_011.step",
+  "stl": "dataset/arch/V3_arch_011.stl",
+  "sketch": "Sketches/V3_arch_011.svg",
+  "plan": "Plans/V3_arch_011.json"
+}

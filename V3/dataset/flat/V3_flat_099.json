@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_099",
+  "category": "flat",
+  "concept": "Window frame + Study 25",
+  "volume_mm3": 80899.348,
+  "triangles": 2312,
+  "plan_novelty": 0.15924,
+  "cheek": 5,
+  "step": "dataset/flat/V3_flat_099.step",
+  "stl": "dataset/flat/V3_flat_099.stl",
+  "sketch": "Sketches/V3_flat_099.svg",
+  "plan": "Plans/V3_flat_099.json"
+}

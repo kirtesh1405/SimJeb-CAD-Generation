@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_173",
+  "category": "block",
+  "concept": "Central pier + Study 22",
+  "volume_mm3": 142064.745,
+  "triangles": 2340,
+  "plan_novelty": 0.11146,
+  "cheek": 1,
+  "step": "dataset/block/V3_block_173.step",
+  "stl": "dataset/block/V3_block_173.stl",
+  "sketch": "Sketches/V3_block_173.svg",
+  "plan": "Plans/V3_block_173.json"
+}

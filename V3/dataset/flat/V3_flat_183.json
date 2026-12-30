@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_183",
+  "category": "flat",
+  "concept": "Diagonal neck + Sail plate",
+  "volume_mm3": 80450.602,
+  "triangles": 2268,
+  "plan_novelty": 0.12993,
+  "cheek": 2,
+  "step": "dataset/flat/V3_flat_183.step",
+  "stl": "dataset/flat/V3_flat_183.stl",
+  "sketch": "Sketches/V3_flat_183.svg",
+  "plan": "Plans/V3_flat_183.json"
+}

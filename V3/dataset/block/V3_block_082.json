@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_082",
+  "category": "block",
+  "concept": "Bastion + Diagonal ridge",
+  "volume_mm3": 120999.079,
+  "triangles": 2372,
+  "plan_novelty": 0.15037,
+  "cheek": 7,
+  "step": "dataset/block/V3_block_082.step",
+  "stl": "dataset/block/V3_block_082.stl",
+  "sketch": "Sketches/V3_block_082.svg",
+  "plan": "Plans/V3_block_082.json"
+}

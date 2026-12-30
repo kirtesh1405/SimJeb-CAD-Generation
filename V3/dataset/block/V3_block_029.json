@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_029",
+  "category": "block",
+  "concept": "Cast elbow + Deep channel",
+  "volume_mm3": 105506.136,
+  "triangles": 2232,
+  "plan_novelty": 0.20916,
+  "cheek": 1,
+  "step": "dataset/block/V3_block_029.step",
+  "stl": "dataset/block/V3_block_029.stl",
+  "sketch": "Sketches/V3_block_029.svg",
+  "plan": "Plans/V3_block_029.json"
+}

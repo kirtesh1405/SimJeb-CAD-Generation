@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_031",
+  "category": "block",
+  "concept": "Twin towers + Twin trenches",
+  "volume_mm3": 162407.665,
+  "triangles": 2304,
+  "plan_novelty": 0.20636,
+  "cheek": 7,
+  "step": "dataset/block/V3_block_031.step",
+  "stl": "dataset/block/V3_block_031.stl",
+  "sketch": "Sketches/V3_block_031.svg",
+  "plan": "Plans/V3_block_031.json"
+}

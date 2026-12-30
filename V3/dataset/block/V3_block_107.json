@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_107",
+  "category": "block",
+  "concept": "Diagonal ridge + Double terrace",
+  "volume_mm3": 103898.247,
+  "triangles": 2400,
+  "plan_novelty": 0.13523,
+  "cheek": 2,
+  "step": "dataset/block/V3_block_107.step",
+  "stl": "dataset/block/V3_block_107.stl",
+  "sketch": "Sketches/V3_block_107.svg",
+  "plan": "Plans/V3_block_107.json"
+}

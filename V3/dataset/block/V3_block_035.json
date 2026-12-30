@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_035",
+  "category": "block",
+  "concept": "Portal block + Twin towers",
+  "volume_mm3": 99652.02,
+  "triangles": 2344,
+  "plan_novelty": 0.19919,
+  "cheek": 4,
+  "step": "dataset/block/V3_block_035.step",
+  "stl": "dataset/block/V3_block_035.stl",
+  "sketch": "Sketches/V3_block_035.svg",
+  "plan": "Plans/V3_block_035.json"
+}

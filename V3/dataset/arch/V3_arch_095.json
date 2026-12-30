@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_095",
+  "category": "arch",
+  "concept": "Forked apex + Center keel",
+  "volume_mm3": 92313.681,
+  "triangles": 2480,
+  "plan_novelty": 0.18017,
+  "cheek": 7,
+  "step": "dataset/arch/V3_arch_095.step",
+  "stl": "dataset/arch/V3_arch_095.stl",
+  "sketch": "Sketches/V3_arch_095.svg",
+  "plan": "Plans/V3_arch_095.json"
+}

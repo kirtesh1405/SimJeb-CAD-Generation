@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_103",
+  "category": "flat",
+  "concept": "Split tail + Study 23",
+  "volume_mm3": 82052.471,
+  "triangles": 2208,
+  "plan_novelty": 0.15608,
+  "cheek": 0,
+  "step": "dataset/flat/V3_flat_103.step",
+  "stl": "dataset/flat/V3_flat_103.stl",
+  "sketch": "Sketches/V3_flat_103.svg",
+  "plan": "Plans/V3_flat_103.json"
+}

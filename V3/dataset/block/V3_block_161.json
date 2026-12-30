@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_161",
+  "category": "block",
+  "concept": "Study 22 + Study 30",
+  "volume_mm3": 155977.836,
+  "triangles": 2344,
+  "plan_novelty": 0.11634,
+  "cheek": 0,
+  "step": "dataset/block/V3_block_161.step",
+  "stl": "dataset/block/V3_block_161.stl",
+  "sketch": "Sketches/V3_block_161.svg",
+  "plan": "Plans/V3_block_161.json"
+}

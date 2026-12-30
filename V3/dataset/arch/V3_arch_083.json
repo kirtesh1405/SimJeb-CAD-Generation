@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_083",
+  "category": "arch",
+  "concept": "Flying buttress + Low bow",
+  "volume_mm3": 86574.022,
+  "triangles": 2460,
+  "plan_novelty": 0.18688,
+  "cheek": 1,
+  "step": "dataset/arch/V3_arch_083.step",
+  "stl": "dataset/arch/V3_arch_083.stl",
+  "sketch": "Sketches/V3_arch_083.svg",
+  "plan": "Plans/V3_arch_083.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_166",
+  "category": "flat",
+  "concept": "Long oval slot + Crowned slot",
+  "volume_mm3": 73250.048,
+  "triangles": 2332,
+  "plan_novelty": 0.13609,
+  "cheek": 7,
+  "step": "dataset/flat/V3_flat_166.step",
+  "stl": "dataset/flat/V3_flat_166.stl",
+  "sketch": "Sketches/V3_flat_166.svg",
+  "plan": "Plans/V3_flat_166.json"
+}

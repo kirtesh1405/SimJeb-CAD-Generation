@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_184",
+  "category": "other",
+  "concept": "Trefoil + Lightning",
+  "volume_mm3": 77276.41,
+  "triangles": 2432,
+  "plan_novelty": 0.25747,
+  "cheek": 3,
+  "step": "dataset/other/V3_other_184.step",
+  "stl": "dataset/other/V3_other_184.stl",
+  "sketch": "Sketches/V3_other_184.svg",
+  "plan": "Plans/V3_other_184.json"
+}

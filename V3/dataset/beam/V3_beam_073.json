@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_073",
+  "category": "beam",
+  "concept": "Woven rails + Twin rails",
+  "volume_mm3": 77942.353,
+  "triangles": 2288,
+  "plan_novelty": 0.26855,
+  "cheek": 2,
+  "step": "dataset/beam/V3_beam_073.step",
+  "stl": "dataset/beam/V3_beam_073.stl",
+  "sketch": "Sketches/V3_beam_073.svg",
+  "plan": "Plans/V3_beam_073.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_145",
+  "category": "beam",
+  "concept": "Cantilever comb + K truss",
+  "volume_mm3": 77202.036,
+  "triangles": 2300,
+  "plan_novelty": 0.23423,
+  "cheek": 2,
+  "step": "dataset/beam/V3_beam_145.step",
+  "stl": "dataset/beam/V3_beam_145.stl",
+  "sketch": "Sketches/V3_beam_145.svg",
+  "plan": "Plans/V3_beam_145.json"
+}

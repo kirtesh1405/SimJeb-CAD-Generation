@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_173",
+  "category": "beam",
+  "concept": "Offset mast + Single elbow",
+  "volume_mm3": 65346.387,
+  "triangles": 2172,
+  "plan_novelty": 0.22449,
+  "cheek": 0,
+  "step": "dataset/beam/V3_beam_173.step",
+  "stl": "dataset/beam/V3_beam_173.stl",
+  "sketch": "Sketches/V3_beam_173.svg",
+  "plan": "Plans/V3_beam_173.json"
+}

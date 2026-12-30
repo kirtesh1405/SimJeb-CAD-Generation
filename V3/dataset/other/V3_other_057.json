@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_057",
+  "category": "other",
+  "concept": "Study 23 + Honeycomb",
+  "volume_mm3": 79086.75,
+  "triangles": 2560,
+  "plan_novelty": 0.30995,
+  "cheek": 6,
+  "step": "dataset/other/V3_other_057.step",
+  "stl": "dataset/other/V3_other_057.stl",
+  "sketch": "Sketches/V3_other_057.svg",
+  "plan": "Plans/V3_other_057.json"
+}

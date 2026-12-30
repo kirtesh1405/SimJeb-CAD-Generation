@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_113",
+  "category": "other",
+  "concept": "Honeycomb + S bend",
+  "volume_mm3": 84976.579,
+  "triangles": 2376,
+  "plan_novelty": 0.27946,
+  "cheek": 2,
+  "step": "dataset/other/V3_other_113.step",
+  "stl": "dataset/other/V3_other_113.stl",
+  "sketch": "Sketches/V3_other_113.svg",
+  "plan": "Plans/V3_other_113.json"
+}

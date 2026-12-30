@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_179",
+  "category": "block",
+  "concept": "Diamond pedestal + Offset spine",
+  "volume_mm3": 126074.816,
+  "triangles": 2264,
+  "plan_novelty": 0.1104,
+  "cheek": 5,
+  "step": "dataset/block/V3_block_179.step",
+  "stl": "dataset/block/V3_block_179.stl",
+  "sketch": "Sketches/V3_block_179.svg",
+  "plan": "Plans/V3_block_179.json"
+}

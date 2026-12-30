@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_155",
+  "category": "beam",
+  "concept": "Scissor frame + Forked spine",
+  "volume_mm3": 78731.496,
+  "triangles": 2348,
+  "plan_novelty": 0.22921,
+  "cheek": 2,
+  "step": "dataset/beam/V3_beam_155.step",
+  "stl": "dataset/beam/V3_beam_155.stl",
+  "sketch": "Sketches/V3_beam_155.svg",
+  "plan": "Plans/V3_beam_155.json"
+}

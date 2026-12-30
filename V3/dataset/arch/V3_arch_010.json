@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_010",
+  "category": "arch",
+  "concept": "Double hump + Forked apex",
+  "volume_mm3": 98825.154,
+  "triangles": 2444,
+  "plan_novelty": 0.28493,
+  "cheek": 7,
+  "step": "dataset/arch/V3_arch_010.step",
+  "stl": "dataset/arch/V3_arch_010.stl",
+  "sketch": "Sketches/V3_arch_010.svg",
+  "plan": "Plans/V3_arch_010.json"
+}

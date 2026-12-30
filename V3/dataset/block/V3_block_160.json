@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_160",
+  "category": "block",
+  "concept": "Split wedge + Study 28",
+  "volume_mm3": 127276.461,
+  "triangles": 2348,
+  "plan_novelty": 0.1165,
+  "cheek": 4,
+  "step": "dataset/block/V3_block_160.step",
+  "stl": "dataset/block/V3_block_160.stl",
+  "sketch": "Sketches/V3_block_160.svg",
+  "plan": "Plans/V3_block_160.json"
+}

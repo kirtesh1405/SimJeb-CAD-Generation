@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_017",
+  "category": "flat",
+  "concept": "Triangular portal + Study 23",
+  "volume_mm3": 87689.068,
+  "triangles": 2264,
+  "plan_novelty": 0.2349,
+  "cheek": 3,
+  "step": "dataset/flat/V3_flat_017.step",
+  "stl": "dataset/flat/V3_flat_017.stl",
+  "sketch": "Sketches/V3_flat_017.svg",
+  "plan": "Plans/V3_flat_017.json"
+}

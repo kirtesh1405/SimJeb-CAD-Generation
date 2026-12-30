@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_146",
+  "category": "block",
+  "concept": "Double terrace + Offset spine",
+  "volume_mm3": 87384.0,
+  "triangles": 2284,
+  "plan_novelty": 0.12013,
+  "cheek": 2,
+  "step": "dataset/block/V3_block_146.step",
+  "stl": "dataset/block/V3_block_146.stl",
+  "sketch": "Sketches/V3_block_146.svg",
+  "plan": "Plans/V3_block_146.json"
+}

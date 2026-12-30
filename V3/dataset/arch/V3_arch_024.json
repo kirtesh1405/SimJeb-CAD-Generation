@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_024",
+  "category": "arch",
+  "concept": "Low bow + Split radius",
+  "volume_mm3": 91773.523,
+  "triangles": 2484,
+  "plan_novelty": 0.24175,
+  "cheek": 2,
+  "step": "dataset/arch/V3_arch_024.step",
+  "stl": "dataset/arch/V3_arch_024.stl",
+  "sketch": "Sketches/V3_arch_024.svg",
+  "plan": "Plans/V3_arch_024.json"
+}

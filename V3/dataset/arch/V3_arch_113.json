@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_113",
+  "category": "arch",
+  "concept": "Ribbed shell + Open arcade",
+  "volume_mm3": 109387.299,
+  "triangles": 2500,
+  "plan_novelty": 0.17386,
+  "cheek": 7,
+  "step": "dataset/arch/V3_arch_113.step",
+  "stl": "dataset/arch/V3_arch_113.stl",
+  "sketch": "Sketches/V3_arch_113.svg",
+  "plan": "Plans/V3_arch_113.json"
+}

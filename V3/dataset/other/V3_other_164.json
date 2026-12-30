@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_164",
+  "category": "other",
+  "concept": "Chain drive + Study 30",
+  "volume_mm3": 87977.016,
+  "triangles": 2484,
+  "plan_novelty": 0.2638,
+  "cheek": 5,
+  "step": "dataset/other/V3_other_164.step",
+  "stl": "dataset/other/V3_other_164.stl",
+  "sketch": "Sketches/V3_other_164.svg",
+  "plan": "Plans/V3_other_164.json"
+}

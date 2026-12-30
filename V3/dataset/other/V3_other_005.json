@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_005",
+  "category": "other",
+  "concept": "Planetary + Study 30",
+  "volume_mm3": 76870.359,
+  "triangles": 2524,
+  "plan_novelty": 0.40995,
+  "cheek": 5,
+  "step": "dataset/other/V3_other_005.step",
+  "stl": "dataset/other/V3_other_005.stl",
+  "sketch": "Sketches/V3_other_005.svg",
+  "plan": "Plans/V3_other_005.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_113",
+  "category": "beam",
+  "concept": "Dogleg pair + Outrigger",
+  "volume_mm3": 68817.224,
+  "triangles": 2304,
+  "plan_novelty": 0.24773,
+  "cheek": 7,
+  "step": "dataset/beam/V3_beam_113.step",
+  "stl": "dataset/beam/V3_beam_113.stl",
+  "sketch": "Sketches/V3_beam_113.svg",
+  "plan": "Plans/V3_beam_113.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_076",
+  "category": "beam",
+  "concept": "Cantilever comb + Single elbow",
+  "volume_mm3": 60774.104,
+  "triangles": 2280,
+  "plan_novelty": 0.26723,
+  "cheek": 1,
+  "step": "dataset/beam/V3_beam_076.step",
+  "stl": "dataset/beam/V3_beam_076.stl",
+  "sketch": "Sketches/V3_beam_076.svg",
+  "plan": "Plans/V3_beam_076.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_190",
+  "category": "other",
+  "concept": "Twin oars + Greek key",
+  "volume_mm3": 81967.02,
+  "triangles": 2328,
+  "plan_novelty": 0.25594,
+  "cheek": 2,
+  "step": "dataset/other/V3_other_190.step",
+  "stl": "dataset/other/V3_other_190.stl",
+  "sketch": "Sketches/V3_other_190.svg",
+  "plan": "Plans/V3_other_190.json"
+}

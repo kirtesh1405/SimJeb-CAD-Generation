@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_025",
+  "category": "arch",
+  "concept": "Study 25 + Roman vault",
+  "volume_mm3": 86702.192,
+  "triangles": 2484,
+  "plan_novelty": 0.24139,
+  "cheek": 5,
+  "step": "dataset/arch/V3_arch_025.step",
+  "stl": "dataset/arch/V3_arch_025.stl",
+  "sketch": "Sketches/V3_arch_025.svg",
+  "plan": "Plans/V3_arch_025.json"
+}

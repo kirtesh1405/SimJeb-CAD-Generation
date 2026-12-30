@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_043",
+  "category": "flat",
+  "concept": "Notched shield + Study 25",
+  "volume_mm3": 80220.528,
+  "triangles": 2324,
+  "plan_novelty": 0.19975,
+  "cheek": 6,
+  "step": "dataset/flat/V3_flat_043.step",
+  "stl": "dataset/flat/V3_flat_043.stl",
+  "sketch": "Sketches/V3_flat_043.svg",
+  "plan": "Plans/V3_flat_043.json"
+}

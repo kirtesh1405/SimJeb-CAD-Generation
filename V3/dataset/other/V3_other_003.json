@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_003",
+  "category": "other",
+  "concept": "Windmill + Chain drive",
+  "volume_mm3": 89381.822,
+  "triangles": 2468,
+  "plan_novelty": 0.44063,
+  "cheek": 4,
+  "step": "dataset/other/V3_other_003.step",
+  "stl": "dataset/other/V3_other_003.stl",
+  "sketch": "Sketches/V3_other_003.svg",
+  "plan": "Plans/V3_other_003.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_185",
+  "category": "block",
+  "concept": "Cast elbow + Helical step",
+  "volume_mm3": 116908.904,
+  "triangles": 2244,
+  "plan_novelty": 0.10887,
+  "cheek": 1,
+  "step": "dataset/block/V3_block_185.step",
+  "stl": "dataset/block/V3_block_185.stl",
+  "sketch": "Sketches/V3_block_185.svg",
+  "plan": "Plans/V3_block_185.json"
+}

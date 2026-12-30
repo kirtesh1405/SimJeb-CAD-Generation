@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_106",
+  "category": "block",
+  "concept": "Split mass + Twin trenches",
+  "volume_mm3": 122349.467,
+  "triangles": 2276,
+  "plan_novelty": 0.13527,
+  "cheek": 4,
+  "step": "dataset/block/V3_block_106.step",
+  "stl": "dataset/block/V3_block_106.stl",
+  "sketch": "Sketches/V3_block_106.svg",
+  "plan": "Plans/V3_block_106.json"
+}

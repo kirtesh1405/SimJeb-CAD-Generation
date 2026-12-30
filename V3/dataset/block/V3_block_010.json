@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_010",
+  "category": "block",
+  "concept": "Study 29 + Twin towers",
+  "volume_mm3": 123543.758,
+  "triangles": 2308,
+  "plan_novelty": 0.26477,
+  "cheek": 0,
+  "step": "dataset/block/V3_block_010.step",
+  "stl": "dataset/block/V3_block_010.stl",
+  "sketch": "Sketches/V3_block_010.svg",
+  "plan": "Plans/V3_block_010.json"
+}

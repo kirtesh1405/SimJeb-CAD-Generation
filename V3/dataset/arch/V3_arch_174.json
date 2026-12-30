@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_174",
+  "category": "arch",
+  "concept": "Center keel + Saddle bridge",
+  "volume_mm3": 93540.76,
+  "triangles": 2472,
+  "plan_novelty": 0.15268,
+  "cheek": 1,
+  "step": "dataset/arch/V3_arch_174.step",
+  "stl": "dataset/arch/V3_arch_174.stl",
+  "sketch": "Sketches/V3_arch_174.svg",
+  "plan": "Plans/V3_arch_174.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_176",
+  "category": "other",
+  "concept": "Chain drive + Bypass loop",
+  "volume_mm3": 85620.995,
+  "triangles": 2424,
+  "plan_novelty": 0.25975,
+  "cheek": 5,
+  "step": "dataset/other/V3_other_176.step",
+  "stl": "dataset/other/V3_other_176.stl",
+  "sketch": "Sketches/V3_other_176.svg",
+  "plan": "Plans/V3_other_176.json"
+}

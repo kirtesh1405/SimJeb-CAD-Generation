@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_095",
+  "category": "block",
+  "concept": "Tapered buttress + Blind courtyard",
+  "volume_mm3": 84454.24,
+  "triangles": 2312,
+  "plan_novelty": 0.14247,
+  "cheek": 4,
+  "step": "dataset/block/V3_block_095.step",
+  "stl": "dataset/block/V3_block_095.stl",
+  "sketch": "Sketches/V3_block_095.svg",
+  "plan": "Plans/V3_block_095.json"
+}

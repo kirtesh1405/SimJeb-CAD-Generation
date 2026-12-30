@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_134",
+  "category": "flat",
+  "concept": "Twin bays + Swept blade",
+  "volume_mm3": 88627.624,
+  "triangles": 2268,
+  "plan_novelty": 0.14494,
+  "cheek": 4,
+  "step": "dataset/flat/V3_flat_134.step",
+  "stl": "dataset/flat/V3_flat_134.stl",
+  "sketch": "Sketches/V3_flat_134.svg",
+  "plan": "Plans/V3_flat_134.json"
+}

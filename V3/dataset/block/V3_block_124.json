@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_124",
+  "category": "block",
+  "concept": "Tapered buttress + Offset spine",
+  "volume_mm3": 90913.071,
+  "triangles": 2256,
+  "plan_novelty": 0.12853,
+  "cheek": 2,
+  "step": "dataset/block/V3_block_124.step",
+  "stl": "dataset/block/V3_block_124.stl",
+  "sketch": "Sketches/V3_block_124.svg",
+  "plan": "Plans/V3_block_124.json"
+}

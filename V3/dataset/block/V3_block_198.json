@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_198",
+  "category": "block",
+  "concept": "Central pier + Tapered buttress",
+  "volume_mm3": 105035.102,
+  "triangles": 2348,
+  "plan_novelty": 0.10568,
+  "cheek": 3,
+  "step": "dataset/block/V3_block_198.step",
+  "stl": "dataset/block/V3_block_198.stl",
+  "sketch": "Sketches/V3_block_198.svg",
+  "plan": "Plans/V3_block_198.json"
+}

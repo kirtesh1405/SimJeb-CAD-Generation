@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_127",
+  "category": "flat",
+  "concept": "Twin bays + Triangular portal",
+  "volume_mm3": 80367.578,
+  "triangles": 2328,
+  "plan_novelty": 0.14729,
+  "cheek": 1,
+  "step": "dataset/flat/V3_flat_127.step",
+  "stl": "dataset/flat/V3_flat_127.stl",
+  "sketch": "Sketches/V3_flat_127.svg",
+  "plan": "Plans/V3_flat_127.json"
+}

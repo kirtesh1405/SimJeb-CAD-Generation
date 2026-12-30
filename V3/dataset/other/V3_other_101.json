@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_101",
+  "category": "other",
+  "concept": "Chain drive + Cross lattice",
+  "volume_mm3": 87230.373,
+  "triangles": 2560,
+  "plan_novelty": 0.28361,
+  "cheek": 1,
+  "step": "dataset/other/V3_other_101.step",
+  "stl": "dataset/other/V3_other_101.stl",
+  "sketch": "Sketches/V3_other_101.svg",
+  "plan": "Plans/V3_other_101.json"
+}

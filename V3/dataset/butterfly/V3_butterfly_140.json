@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_140",
+  "category": "butterfly",
+  "concept": "Fan lobes + Swallowtail",
+  "volume_mm3": 79764.223,
+  "triangles": 2232,
+  "plan_novelty": 0.17706,
+  "cheek": 4,
+  "step": "dataset/butterfly/V3_butterfly_140.step",
+  "stl": "dataset/butterfly/V3_butterfly_140.stl",
+  "sketch": "Sketches/V3_butterfly_140.svg",
+  "plan": "Plans/V3_butterfly_140.json"
+}

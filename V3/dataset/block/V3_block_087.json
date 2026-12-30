@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_087",
+  "category": "block",
+  "concept": "Cantilever shelf + Twin towers",
+  "volume_mm3": 146574.332,
+  "triangles": 2284,
+  "plan_novelty": 0.14786,
+  "cheek": 1,
+  "step": "dataset/block/V3_block_087.step",
+  "stl": "dataset/block/V3_block_087.stl",
+  "sketch": "Sketches/V3_block_087.svg",
+  "plan": "Plans/V3_block_087.json"
+}

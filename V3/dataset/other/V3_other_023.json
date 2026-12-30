@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_023",
+  "category": "other",
+  "concept": "Windmill + Cross lattice",
+  "volume_mm3": 81479.53,
+  "triangles": 2408,
+  "plan_novelty": 0.3453,
+  "cheek": 6,
+  "step": "dataset/other/V3_other_023.step",
+  "stl": "dataset/other/V3_other_023.stl",
+  "sketch": "Sketches/V3_other_023.svg",
+  "plan": "Plans/V3_other_023.json"
+}

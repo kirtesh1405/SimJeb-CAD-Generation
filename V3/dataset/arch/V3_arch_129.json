@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_129",
+  "category": "arch",
+  "concept": "Unequal spans + Open arcade",
+  "volume_mm3": 103933.245,
+  "triangles": 2436,
+  "plan_novelty": 0.16876,
+  "cheek": 7,
+  "step": "dataset/arch/V3_arch_129.step",
+  "stl": "dataset/arch/V3_arch_129.stl",
+  "sketch": "Sketches/V3_arch_129.svg",
+  "plan": "Plans/V3_arch_129.json"
+}

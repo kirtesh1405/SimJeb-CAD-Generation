@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_032",
+  "category": "block",
+  "concept": "Study 25 + Diagonal ridge",
+  "volume_mm3": 129547.62,
+  "triangles": 2392,
+  "plan_novelty": 0.2045,
+  "cheek": 2,
+  "step": "dataset/block/V3_block_032.step",
+  "stl": "dataset/block/V3_block_032.stl",
+  "sketch": "Sketches/V3_block_032.svg",
+  "plan": "Plans/V3_block_032.json"
+}

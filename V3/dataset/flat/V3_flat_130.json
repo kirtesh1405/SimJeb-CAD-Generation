@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_130",
+  "category": "flat",
+  "concept": "Keystone + Triangular portal",
+  "volume_mm3": 92353.483,
+  "triangles": 2232,
+  "plan_novelty": 0.14676,
+  "cheek": 3,
+  "step": "dataset/flat/V3_flat_130.step",
+  "stl": "dataset/flat/V3_flat_130.stl",
+  "sketch": "Sketches/V3_flat_130.svg",
+  "plan": "Plans/V3_flat_130.json"
+}

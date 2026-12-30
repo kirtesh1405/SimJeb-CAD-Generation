@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_043",
+  "category": "block",
+  "concept": "Study 23 + Cantilever shelf",
+  "volume_mm3": 136633.328,
+  "triangles": 2348,
+  "plan_novelty": 0.18651,
+  "cheek": 3,
+  "step": "dataset/block/V3_block_043.step",
+  "stl": "dataset/block/V3_block_043.stl",
+  "sketch": "Sketches/V3_block_043.svg",
+  "plan": "Plans/V3_block_043.json"
+}

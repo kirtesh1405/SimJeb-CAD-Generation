@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_101",
+  "category": "beam",
+  "concept": "Spider + K truss",
+  "volume_mm3": 75388.135,
+  "triangles": 2320,
+  "plan_novelty": 0.25403,
+  "cheek": 6,
+  "step": "dataset/beam/V3_beam_101.step",
+  "stl": "dataset/beam/V3_beam_101.stl",
+  "sketch": "Sketches/V3_beam_101.svg",
+  "plan": "Plans/V3_beam_101.json"
+}

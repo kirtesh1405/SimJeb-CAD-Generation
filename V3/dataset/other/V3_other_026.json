@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_026",
+  "category": "other",
+  "concept": "Annular hub + Study 22",
+  "volume_mm3": 71827.412,
+  "triangles": 2564,
+  "plan_novelty": 0.33379,
+  "cheek": 4,
+  "step": "dataset/other/V3_other_026.step",
+  "stl": "dataset/other/V3_other_026.stl",
+  "sketch": "Sketches/V3_other_026.svg",
+  "plan": "Plans/V3_other_026.json"
+}

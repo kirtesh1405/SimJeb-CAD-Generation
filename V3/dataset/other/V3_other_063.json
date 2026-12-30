@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_063",
+  "category": "other",
+  "concept": "Planetary + Tuning fork",
+  "volume_mm3": 70952.206,
+  "triangles": 2424,
+  "plan_novelty": 0.30313,
+  "cheek": 5,
+  "step": "dataset/other/V3_other_063.step",
+  "stl": "dataset/other/V3_other_063.stl",
+  "sketch": "Sketches/V3_other_063.svg",
+  "plan": "Plans/V3_other_063.json"
+}

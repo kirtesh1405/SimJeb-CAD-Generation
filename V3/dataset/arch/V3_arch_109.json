@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_109",
+  "category": "arch",
+  "concept": "Forked apex + Long gallery",
+  "volume_mm3": 103955.312,
+  "triangles": 2512,
+  "plan_novelty": 0.17596,
+  "cheek": 3,
+  "step": "dataset/arch/V3_arch_109.step",
+  "stl": "dataset/arch/V3_arch_109.stl",
+  "sketch": "Sketches/V3_arch_109.svg",
+  "plan": "Plans/V3_arch_109.json"
+}

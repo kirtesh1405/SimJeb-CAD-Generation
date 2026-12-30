@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_013",
+  "category": "butterfly",
+  "concept": "Offset wing + Fan lobes",
+  "volume_mm3": 87298.918,
+  "triangles": 2280,
+  "plan_novelty": 0.27902,
+  "cheek": 3,
+  "step": "dataset/butterfly/V3_butterfly_013.step",
+  "stl": "dataset/butterfly/V3_butterfly_013.stl",
+  "sketch": "Sketches/V3_butterfly_013.svg",
+  "plan": "Plans/V3_butterfly_013.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_028",
+  "category": "other",
+  "concept": "Study 29 + Nested triangles",
+  "volume_mm3": 78549.245,
+  "triangles": 2464,
+  "plan_novelty": 0.33269,
+  "cheek": 7,
+  "step": "dataset/other/V3_other_028.step",
+  "stl": "dataset/other/V3_other_028.stl",
+  "sketch": "Sketches/V3_other_028.svg",
+  "plan": "Plans/V3_other_028.json"
+}

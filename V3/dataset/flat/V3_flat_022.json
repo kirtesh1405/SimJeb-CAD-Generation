@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_022",
+  "category": "flat",
+  "concept": "Twin bays + Stepped flange",
+  "volume_mm3": 81966.906,
+  "triangles": 2356,
+  "plan_novelty": 0.22664,
+  "cheek": 7,
+  "step": "dataset/flat/V3_flat_022.step",
+  "stl": "dataset/flat/V3_flat_022.stl",
+  "sketch": "Sketches/V3_flat_022.svg",
+  "plan": "Plans/V3_flat_022.json"
+}

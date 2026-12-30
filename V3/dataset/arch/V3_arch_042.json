@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_042",
+  "category": "arch",
+  "concept": "Bent arch + Open arcade",
+  "volume_mm3": 102744.678,
+  "triangles": 2500,
+  "plan_novelty": 0.22093,
+  "cheek": 4,
+  "step": "dataset/arch/V3_arch_042.step",
+  "stl": "dataset/arch/V3_arch_042.stl",
+  "sketch": "Sketches/V3_arch_042.svg",
+  "plan": "Plans/V3_arch_042.json"
+}

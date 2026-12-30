@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_191",
+  "category": "block",
+  "concept": "Deep channel + Split wedge",
+  "volume_mm3": 105823.91,
+  "triangles": 2308,
+  "plan_novelty": 0.10747,
+  "cheek": 6,
+  "step": "dataset/block/V3_block_191.step",
+  "stl": "dataset/block/V3_block_191.stl",
+  "sketch": "Sketches/V3_block_191.svg",
+  "plan": "Plans/V3_block_191.json"
+}

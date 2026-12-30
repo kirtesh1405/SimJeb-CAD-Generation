@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_169",
+  "category": "beam",
+  "concept": "Twin rails + Warren truss",
+  "volume_mm3": 78956.636,
+  "triangles": 2268,
+  "plan_novelty": 0.22513,
+  "cheek": 2,
+  "step": "dataset/beam/V3_beam_169.step",
+  "stl": "dataset/beam/V3_beam_169.stl",
+  "sketch": "Sketches/V3_beam_169.svg",
+  "plan": "Plans/V3_beam_169.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_131",
+  "category": "beam",
+  "concept": "Study 25 + Outrigger",
+  "volume_mm3": 82740.499,
+  "triangles": 2360,
+  "plan_novelty": 0.23878,
+  "cheek": 2,
+  "step": "dataset/beam/V3_beam_131.step",
+  "stl": "dataset/beam/V3_beam_131.stl",
+  "sketch": "Sketches/V3_beam_131.svg",
+  "plan": "Plans/V3_beam_131.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_095",
+  "category": "butterfly",
+  "concept": "Gull + Study 30",
+  "volume_mm3": 82953.777,
+  "triangles": 2284,
+  "plan_novelty": 0.19332,
+  "cheek": 3,
+  "step": "dataset/butterfly/V3_butterfly_095.step",
+  "stl": "dataset/butterfly/V3_butterfly_095.stl",
+  "sketch": "Sketches/V3_butterfly_095.svg",
+  "plan": "Plans/V3_butterfly_095.json"
+}

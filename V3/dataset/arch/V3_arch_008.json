@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_008",
+  "category": "arch",
+  "concept": "Double hump + Center keel",
+  "volume_mm3": 101309.942,
+  "triangles": 2408,
+  "plan_novelty": 0.29129,
+  "cheek": 5,
+  "step": "dataset/arch/V3_arch_008.step",
+  "stl": "dataset/arch/V3_arch_008.stl",
+  "sketch": "Sketches/V3_arch_008.svg",
+  "plan": "Plans/V3_arch_008.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_055",
+  "category": "flat",
+  "concept": "Folded ribbon + Split tail",
+  "volume_mm3": 86792.841,
+  "triangles": 2300,
+  "plan_novelty": 0.18641,
+  "cheek": 7,
+  "step": "dataset/flat/V3_flat_055.step",
+  "stl": "dataset/flat/V3_flat_055.stl",
+  "sketch": "Sketches/V3_flat_055.svg",
+  "plan": "Plans/V3_flat_055.json"
+}

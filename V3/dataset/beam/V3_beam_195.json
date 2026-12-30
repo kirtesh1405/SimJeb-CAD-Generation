@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_195",
+  "category": "beam",
+  "concept": "Warren truss + Single elbow",
+  "volume_mm3": 76361.533,
+  "triangles": 2212,
+  "plan_novelty": 0.21734,
+  "cheek": 4,
+  "step": "dataset/beam/V3_beam_195.step",
+  "stl": "dataset/beam/V3_beam_195.stl",
+  "sketch": "Sketches/V3_beam_195.svg",
+  "plan": "Plans/V3_beam_195.json"
+}

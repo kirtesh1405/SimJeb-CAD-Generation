@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_087",
+  "category": "butterfly",
+  "concept": "Split feathers + Two stage wing",
+  "volume_mm3": 82010.17,
+  "triangles": 2312,
+  "plan_novelty": 0.19579,
+  "cheek": 4,
+  "step": "dataset/butterfly/V3_butterfly_087.step",
+  "stl": "dataset/butterfly/V3_butterfly_087.stl",
+  "sketch": "Sketches/V3_butterfly_087.svg",
+  "plan": "Plans/V3_butterfly_087.json"
+}

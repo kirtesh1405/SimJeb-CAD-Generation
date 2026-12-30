@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_002",
+  "category": "butterfly",
+  "concept": "Gull + Four petals",
+  "volume_mm3": 80419.325,
+  "triangles": 2292,
+  "plan_novelty": 0.41919,
+  "cheek": 2,
+  "step": "dataset/butterfly/V3_butterfly_002.step",
+  "stl": "dataset/butterfly/V3_butterfly_002.stl",
+  "sketch": "Sketches/V3_butterfly_002.svg",
+  "plan": "Plans/V3_butterfly_002.json"
+}

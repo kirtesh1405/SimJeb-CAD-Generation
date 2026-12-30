@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_197",
+  "category": "flat",
+  "concept": "Study 25 + Chevron cut",
+  "volume_mm3": 81858.878,
+  "triangles": 2268,
+  "plan_novelty": 0.12543,
+  "cheek": 0,
+  "step": "dataset/flat/V3_flat_197.step",
+  "stl": "dataset/flat/V3_flat_197.stl",
+  "sketch": "Sketches/V3_flat_197.svg",
+  "plan": "Plans/V3_flat_197.json"
+}

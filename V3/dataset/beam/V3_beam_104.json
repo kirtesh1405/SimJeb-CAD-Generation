@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_104",
+  "category": "beam",
+  "concept": "Vierendeel + Double Y",
+  "volume_mm3": 81297.888,
+  "triangles": 2380,
+  "plan_novelty": 0.25189,
+  "cheek": 2,
+  "step": "dataset/beam/V3_beam_104.step",
+  "stl": "dataset/beam/V3_beam_104.stl",
+  "sketch": "Sketches/V3_beam_104.svg",
+  "plan": "Plans/V3_beam_104.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_042",
+  "category": "block",
+  "concept": "Deep channel + Central pier",
+  "volume_mm3": 106570.252,
+  "triangles": 2332,
+  "plan_novelty": 0.19113,
+  "cheek": 2,
+  "step": "dataset/block/V3_block_042.step",
+  "stl": "dataset/block/V3_block_042.stl",
+  "sketch": "Sketches/V3_block_042.svg",
+  "plan": "Plans/V3_block_042.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_056",
+  "category": "other",
+  "concept": "Study 21 + Cross lattice",
+  "volume_mm3": 83349.614,
+  "triangles": 2396,
+  "plan_novelty": 0.31214,
+  "cheek": 6,
+  "step": "dataset/other/V3_other_056.step",
+  "stl": "dataset/other/V3_other_056.stl",
+  "sketch": "Sketches/V3_other_056.svg",
+  "plan": "Plans/V3_other_056.json"
+}

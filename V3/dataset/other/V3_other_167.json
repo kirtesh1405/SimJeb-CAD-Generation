@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_167",
+  "category": "other",
+  "concept": "Offset halo + Polygon wheel",
+  "volume_mm3": 70200.854,
+  "triangles": 2400,
+  "plan_novelty": 0.26331,
+  "cheek": 1,
+  "step": "dataset/other/V3_other_167.step",
+  "stl": "dataset/other/V3_other_167.stl",
+  "sketch": "Sketches/V3_other_167.svg",
+  "plan": "Plans/V3_other_167.json"
+}

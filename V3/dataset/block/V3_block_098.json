@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_098",
+  "category": "block",
+  "concept": "Portal block + Split mass",
+  "volume_mm3": 115356.727,
+  "triangles": 2328,
+  "plan_novelty": 0.14114,
+  "cheek": 5,
+  "step": "dataset/block/V3_block_098.step",
+  "stl": "dataset/block/V3_block_098.stl",
+  "sketch": "Sketches/V3_block_098.svg",
+  "plan": "Plans/V3_block_098.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_152",
+  "category": "arch",
+  "concept": "Long gallery + Low bow",
+  "volume_mm3": 104371.525,
+  "triangles": 2464,
+  "plan_novelty": 0.15988,
+  "cheek": 2,
+  "step": "dataset/arch/V3_arch_152.step",
+  "stl": "dataset/arch/V3_arch_152.stl",
+  "sketch": "Sketches/V3_arch_152.svg",
+  "plan": "Plans/V3_arch_152.json"
+}

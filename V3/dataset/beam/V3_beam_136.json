@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_136",
+  "category": "beam",
+  "concept": "Single elbow + Spider",
+  "volume_mm3": 79006.071,
+  "triangles": 2248,
+  "plan_novelty": 0.23734,
+  "cheek": 3,
+  "step": "dataset/beam/V3_beam_136.step",
+  "stl": "dataset/beam/V3_beam_136.stl",
+  "sketch": "Sketches/V3_beam_136.svg",
+  "plan": "Plans/V3_beam_136.json"
+}

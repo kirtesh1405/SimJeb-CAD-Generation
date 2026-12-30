@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_074",
+  "category": "butterfly",
+  "concept": "Study 26 + Four petals",
+  "volume_mm3": 83578.479,
+  "triangles": 2288,
+  "plan_novelty": 0.201,
+  "cheek": 2,
+  "step": "dataset/butterfly/V3_butterfly_074.step",
+  "stl": "dataset/butterfly/V3_butterfly_074.stl",
+  "sketch": "Sketches/V3_butterfly_074.svg",
+  "plan": "Plans/V3_butterfly_074.json"
+}

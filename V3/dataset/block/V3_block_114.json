@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_114",
+  "category": "block",
+  "concept": "Study 30 + Honeycomb plinth",
+  "volume_mm3": 120842.302,
+  "triangles": 2428,
+  "plan_novelty": 0.13304,
+  "cheek": 7,
+  "step": "dataset/block/V3_block_114.step",
+  "stl": "dataset/block/V3_block_114.stl",
+  "sketch": "Sketches/V3_block_114.svg",
+  "plan": "Plans/V3_block_114.json"
+}

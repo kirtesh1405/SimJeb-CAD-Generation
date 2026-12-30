@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_171",
+  "category": "other",
+  "concept": "Polygon wheel + Study 23",
+  "volume_mm3": 78094.109,
+  "triangles": 2508,
+  "plan_novelty": 0.26094,
+  "cheek": 4,
+  "step": "dataset/other/V3_other_171.step",
+  "stl": "dataset/other/V3_other_171.stl",
+  "sketch": "Sketches/V3_other_171.svg",
+  "plan": "Plans/V3_other_171.json"
+}

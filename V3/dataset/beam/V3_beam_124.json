@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_124",
+  "category": "beam",
+  "concept": "Tied bow + Warren truss",
+  "volume_mm3": 84738.703,
+  "triangles": 2348,
+  "plan_novelty": 0.24127,
+  "cheek": 2,
+  "step": "dataset/beam/V3_beam_124.step",
+  "stl": "dataset/beam/V3_beam_124.stl",
+  "sketch": "Sketches/V3_beam_124.svg",
+  "plan": "Plans/V3_beam_124.json"
+}

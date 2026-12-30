@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_051",
+  "category": "beam",
+  "concept": "Split ladder + Warren truss",
+  "volume_mm3": 88655.244,
+  "triangles": 2324,
+  "plan_novelty": 0.28403,
+  "cheek": 2,
+  "step": "dataset/beam/V3_beam_051.step",
+  "stl": "dataset/beam/V3_beam_051.stl",
+  "sketch": "Sketches/V3_beam_051.svg",
+  "plan": "Plans/V3_beam_051.json"
+}

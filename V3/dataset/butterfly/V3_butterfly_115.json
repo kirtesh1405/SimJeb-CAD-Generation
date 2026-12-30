@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_115",
+  "category": "butterfly",
+  "concept": "Pinched kite + Gull",
+  "volume_mm3": 82165.178,
+  "triangles": 2248,
+  "plan_novelty": 0.186,
+  "cheek": 0,
+  "step": "dataset/butterfly/V3_butterfly_115.step",
+  "stl": "dataset/butterfly/V3_butterfly_115.stl",
+  "sketch": "Sketches/V3_butterfly_115.svg",
+  "plan": "Plans/V3_butterfly_115.json"
+}

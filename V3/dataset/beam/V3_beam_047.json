@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_047",
+  "category": "beam",
+  "concept": "Tied bow + Outrigger",
+  "volume_mm3": 77440.279,
+  "triangles": 2312,
+  "plan_novelty": 0.28957,
+  "cheek": 3,
+  "step": "dataset/beam/V3_beam_047.step",
+  "stl": "dataset/beam/V3_beam_047.stl",
+  "sketch": "Sketches/V3_beam_047.svg",
+  "plan": "Plans/V3_beam_047.json"
+}

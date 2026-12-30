@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_023",
+  "category": "beam",
+  "concept": "Study 30 + Study 21",
+  "volume_mm3": 73711.731,
+  "triangles": 2304,
+  "plan_novelty": 0.32238,
+  "cheek": 5,
+  "step": "dataset/beam/V3_beam_023.step",
+  "stl": "dataset/beam/V3_beam_023.stl",
+  "sketch": "Sketches/V3_beam_023.svg",
+  "plan": "Plans/V3_beam_023.json"
+}

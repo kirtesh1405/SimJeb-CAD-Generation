@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_072",
+  "category": "block",
+  "concept": "Blind courtyard + Helical step",
+  "volume_mm3": 120068.9,
+  "triangles": 2252,
+  "plan_novelty": 0.15416,
+  "cheek": 0,
+  "step": "dataset/block/V3_block_072.step",
+  "stl": "dataset/block/V3_block_072.stl",
+  "sketch": "Sketches/V3_block_072.svg",
+  "plan": "Plans/V3_block_072.json"
+}

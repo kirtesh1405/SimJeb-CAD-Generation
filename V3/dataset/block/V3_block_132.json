@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_132",
+  "category": "block",
+  "concept": "Study 28 + Double terrace",
+  "volume_mm3": 112761.455,
+  "triangles": 2352,
+  "plan_novelty": 0.12472,
+  "cheek": 5,
+  "step": "dataset/block/V3_block_132.step",
+  "stl": "dataset/block/V3_block_132.stl",
+  "sketch": "Sketches/V3_block_132.svg",
+  "plan": "Plans/V3_block_132.json"
+}

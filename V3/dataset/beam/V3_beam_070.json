@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_070",
+  "category": "beam",
+  "concept": "Offset mast + Study 25",
+  "volume_mm3": 76869.397,
+  "triangles": 2320,
+  "plan_novelty": 0.26931,
+  "cheek": 4,
+  "step": "dataset/beam/V3_beam_070.step",
+  "stl": "dataset/beam/V3_beam_070.stl",
+  "sketch": "Sketches/V3_beam_070.svg",
+  "plan": "Plans/V3_beam_070.json"
+}

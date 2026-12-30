@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_006",
+  "category": "beam",
+  "concept": "Split ladder + Study 28",
+  "volume_mm3": 81046.54,
+  "triangles": 2352,
+  "plan_novelty": 0.39084,
+  "cheek": 6,
+  "step": "dataset/beam/V3_beam_006.step",
+  "stl": "dataset/beam/V3_beam_006.stl",
+  "sketch": "Sketches/V3_beam_006.svg",
+  "plan": "Plans/V3_beam_006.json"
+}

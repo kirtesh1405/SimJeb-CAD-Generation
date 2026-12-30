@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_200",
+  "category": "block",
+  "concept": "Blind courtyard + Portal block",
+  "volume_mm3": 92967.086,
+  "triangles": 2288,
+  "plan_novelty": 0.10536,
+  "cheek": 0,
+  "step": "dataset/block/V3_block_200.step",
+  "stl": "dataset/block/V3_block_200.stl",
+  "sketch": "Sketches/V3_block_200.svg",
+  "plan": "Plans/V3_block_200.json"
+}

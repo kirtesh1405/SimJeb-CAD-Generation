@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_056",
+  "category": "flat",
+  "concept": "Crowned slot + Twin bays",
+  "volume_mm3": 81330.744,
+  "triangles": 2344,
+  "plan_novelty": 0.18495,
+  "cheek": 6,
+  "step": "dataset/flat/V3_flat_056.step",
+  "stl": "dataset/flat/V3_flat_056.stl",
+  "sketch": "Sketches/V3_flat_056.svg",
+  "plan": "Plans/V3_flat_056.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_090",
+  "category": "block",
+  "concept": "Diagonal ridge + Twin trenches",
+  "volume_mm3": 133034.912,
+  "triangles": 2256,
+  "plan_novelty": 0.14598,
+  "cheek": 0,
+  "step": "dataset/block/V3_block_090.step",
+  "stl": "dataset/block/V3_block_090.stl",
+  "sketch": "Sketches/V3_block_090.svg",
+  "plan": "Plans/V3_block_090.json"
+}

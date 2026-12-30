@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_065",
+  "category": "other",
+  "concept": "Zigzag loop + Offset halo",
+  "volume_mm3": 74427.381,
+  "triangles": 2428,
+  "plan_novelty": 0.30261,
+  "cheek": 7,
+  "step": "dataset/other/V3_other_065.step",
+  "stl": "dataset/other/V3_other_065.stl",
+  "sketch": "Sketches/V3_other_065.svg",
+  "plan": "Plans/V3_other_065.json"
+}

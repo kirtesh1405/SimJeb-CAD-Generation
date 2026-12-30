@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_087",
+  "category": "flat",
+  "concept": "Study 25 + Sail plate",
+  "volume_mm3": 79063.814,
+  "triangles": 2332,
+  "plan_novelty": 0.16667,
+  "cheek": 1,
+  "step": "dataset/flat/V3_flat_087.step",
+  "stl": "dataset/flat/V3_flat_087.stl",
+  "sketch": "Sketches/V3_flat_087.svg",
+  "plan": "Plans/V3_flat_087.json"
+}

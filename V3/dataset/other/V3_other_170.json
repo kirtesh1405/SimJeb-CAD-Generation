@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_170",
+  "category": "other",
+  "concept": "Planetary + Bypass loop",
+  "volume_mm3": 81772.072,
+  "triangles": 2416,
+  "plan_novelty": 0.26274,
+  "cheek": 3,
+  "step": "dataset/other/V3_other_170.step",
+  "stl": "dataset/other/V3_other_170.stl",
+  "sketch": "Sketches/V3_other_170.svg",
+  "plan": "Plans/V3_other_170.json"
+}

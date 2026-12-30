@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_119",
+  "category": "other",
+  "concept": "Study 30 + Trefoil",
+  "volume_mm3": 77186.527,
+  "triangles": 2546,
+  "plan_novelty": 0.27799,
+  "cheek": 4,
+  "step": "dataset/other/V3_other_119.step",
+  "stl": "dataset/other/V3_other_119.stl",
+  "sketch": "Sketches/V3_other_119.svg",
+  "plan": "Plans/V3_other_119.json"
+}

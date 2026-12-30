@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_156",
+  "category": "flat",
+  "concept": "Hourglass plate + Split tail",
+  "volume_mm3": 80310.152,
+  "triangles": 2236,
+  "plan_novelty": 0.13933,
+  "cheek": 3,
+  "step": "dataset/flat/V3_flat_156.step",
+  "stl": "dataset/flat/V3_flat_156.stl",
+  "sketch": "Sketches/V3_flat_156.svg",
+  "plan": "Plans/V3_flat_156.json"
+}

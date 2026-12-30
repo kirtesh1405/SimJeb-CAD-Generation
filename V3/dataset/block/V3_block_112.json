@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_112",
+  "category": "block",
+  "concept": "Deep channel + Double terrace",
+  "volume_mm3": 117356.336,
+  "triangles": 2188,
+  "plan_novelty": 0.13364,
+  "cheek": 0,
+  "step": "dataset/block/V3_block_112.step",
+  "stl": "dataset/block/V3_block_112.stl",
+  "sketch": "Sketches/V3_block_112.svg",
+  "plan": "Plans/V3_block_112.json"
+}

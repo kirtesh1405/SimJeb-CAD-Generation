@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_017",
+  "category": "other",
+  "concept": "S bend + Orbit",
+  "volume_mm3": 80033.302,
+  "triangles": 2420,
+  "plan_novelty": 0.35459,
+  "cheek": 4,
+  "step": "dataset/other/V3_other_017.step",
+  "stl": "dataset/other/V3_other_017.stl",
+  "sketch": "Sketches/V3_other_017.svg",
+  "plan": "Plans/V3_other_017.json"
+}

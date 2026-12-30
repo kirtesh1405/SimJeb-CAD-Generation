@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_019",
+  "category": "block",
+  "concept": "Twin trenches + Study 23",
+  "volume_mm3": 106834.315,
+  "triangles": 2428,
+  "plan_novelty": 0.22834,
+  "cheek": 7,
+  "step": "dataset/block/V3_block_019.step",
+  "stl": "dataset/block/V3_block_019.stl",
+  "sketch": "Sketches/V3_block_019.svg",
+  "plan": "Plans/V3_block_019.json"
+}

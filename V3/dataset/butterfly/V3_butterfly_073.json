@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_073",
+  "category": "butterfly",
+  "concept": "Lacewing + Study 28",
+  "volume_mm3": 84305.245,
+  "triangles": 2292,
+  "plan_novelty": 0.20151,
+  "cheek": 0,
+  "step": "dataset/butterfly/V3_butterfly_073.step",
+  "stl": "dataset/butterfly/V3_butterfly_073.stl",
+  "sketch": "Sketches/V3_butterfly_073.svg",
+  "plan": "Plans/V3_butterfly_073.json"
+}

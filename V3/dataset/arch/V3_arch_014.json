@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_014",
+  "category": "arch",
+  "concept": "Split radius + Flying buttress",
+  "volume_mm3": 93505.692,
+  "triangles": 2402,
+  "plan_novelty": 0.27155,
+  "cheek": 3,
+  "step": "dataset/arch/V3_arch_014.step",
+  "stl": "dataset/arch/V3_arch_014.stl",
+  "sketch": "Sketches/V3_arch_014.svg",
+  "plan": "Plans/V3_arch_014.json"
+}

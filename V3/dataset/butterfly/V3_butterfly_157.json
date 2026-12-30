@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_157",
+  "category": "butterfly",
+  "concept": "Fan lobes + Lacewing",
+  "volume_mm3": 75614.041,
+  "triangles": 2336,
+  "plan_novelty": 0.17273,
+  "cheek": 1,
+  "step": "dataset/butterfly/V3_butterfly_157.step",
+  "stl": "dataset/butterfly/V3_butterfly_157.stl",
+  "sketch": "Sketches/V3_butterfly_157.svg",
+  "plan": "Plans/V3_butterfly_157.json"
+}

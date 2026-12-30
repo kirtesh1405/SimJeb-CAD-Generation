@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_168",
+  "category": "arch",
+  "concept": "Study 30 + Bent arch",
+  "volume_mm3": 87973.059,
+  "triangles": 2410,
+  "plan_novelty": 0.15483,
+  "cheek": 4,
+  "step": "dataset/arch/V3_arch_168.step",
+  "stl": "dataset/arch/V3_arch_168.stl",
+  "sketch": "Sketches/V3_arch_168.svg",
+  "plan": "Plans/V3_arch_168.json"
+}

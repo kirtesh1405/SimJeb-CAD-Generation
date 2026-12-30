@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_139",
+  "category": "block",
+  "concept": "Study 24 + Blind courtyard",
+  "volume_mm3": 104864.2,
+  "triangles": 2372,
+  "plan_novelty": 0.12242,
+  "cheek": 7,
+  "step": "dataset/block/V3_block_139.step",
+  "stl": "dataset/block/V3_block_139.stl",
+  "sketch": "Sketches/V3_block_139.svg",
+  "plan": "Plans/V3_block_139.json"
+}

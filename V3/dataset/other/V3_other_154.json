@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_154",
+  "category": "other",
+  "concept": "S bend + Study 27",
+  "volume_mm3": 87598.887,
+  "triangles": 2352,
+  "plan_novelty": 0.26649,
+  "cheek": 7,
+  "step": "dataset/other/V3_other_154.step",
+  "stl": "dataset/other/V3_other_154.stl",
+  "sketch": "Sketches/V3_other_154.svg",
+  "plan": "Plans/V3_other_154.json"
+}

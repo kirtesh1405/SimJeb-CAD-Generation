@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_139",
+  "category": "other",
+  "concept": "Study 24 + Orbit",
+  "volume_mm3": 77067.795,
+  "triangles": 2448,
+  "plan_novelty": 0.27292,
+  "cheek": 6,
+  "step": "dataset/other/V3_other_139.step",
+  "stl": "dataset/other/V3_other_139.stl",
+  "sketch": "Sketches/V3_other_139.svg",
+  "plan": "Plans/V3_other_139.json"
+}

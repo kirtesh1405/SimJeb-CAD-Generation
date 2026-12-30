@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_017",
+  "category": "block",
+  "concept": "Portal block + Double terrace",
+  "volume_mm3": 90443.953,
+  "triangles": 2372,
+  "plan_novelty": 0.23193,
+  "cheek": 2,
+  "step": "dataset/block/V3_block_017.step",
+  "stl": "dataset/block/V3_block_017.stl",
+  "sketch": "Sketches/V3_block_017.svg",
+  "plan": "Plans/V3_block_017.json"
+}

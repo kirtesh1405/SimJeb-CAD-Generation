@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_037",
+  "category": "flat",
+  "concept": "Study 25 + Asymmetric tray",
+  "volume_mm3": 80574.762,
+  "triangles": 2332,
+  "plan_novelty": 0.20494,
+  "cheek": 6,
+  "step": "dataset/flat/V3_flat_037.step",
+  "stl": "dataset/flat/V3_flat_037.stl",
+  "sketch": "Sketches/V3_flat_037.svg",
+  "plan": "Plans/V3_flat_037.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_021",
+  "category": "block",
+  "concept": "Twin towers + Tapered buttress",
+  "volume_mm3": 132644.637,
+  "triangles": 2284,
+  "plan_novelty": 0.22373,
+  "cheek": 2,
+  "step": "dataset/block/V3_block_021.step",
+  "stl": "dataset/block/V3_block_021.stl",
+  "sketch": "Sketches/V3_block_021.svg",
+  "plan": "Plans/V3_block_021.json"
+}

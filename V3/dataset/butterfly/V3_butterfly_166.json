@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_166",
+  "category": "butterfly",
+  "concept": "Gull + Flared delta",
+  "volume_mm3": 94413.691,
+  "triangles": 2288,
+  "plan_novelty": 0.17055,
+  "cheek": 2,
+  "step": "dataset/butterfly/V3_butterfly_166.step",
+  "stl": "dataset/butterfly/V3_butterfly_166.stl",
+  "sketch": "Sketches/V3_butterfly_166.svg",
+  "plan": "Plans/V3_butterfly_166.json"
+}

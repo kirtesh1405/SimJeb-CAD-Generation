@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_045",
+  "category": "beam",
+  "concept": "Woven rails + Study 26",
+  "volume_mm3": 76539.72,
+  "triangles": 2272,
+  "plan_novelty": 0.29112,
+  "cheek": 0,
+  "step": "dataset/beam/V3_beam_045.step",
+  "stl": "dataset/beam/V3_beam_045.stl",
+  "sketch": "Sketches/V3_beam_045.svg",
+  "plan": "Plans/V3_beam_045.json"
+}

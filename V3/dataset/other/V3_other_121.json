@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_121",
+  "category": "other",
+  "concept": "Trefoil + Windmill",
+  "volume_mm3": 80047.052,
+  "triangles": 2488,
+  "plan_novelty": 0.27795,
+  "cheek": 2,
+  "step": "dataset/other/V3_other_121.step",
+  "stl": "dataset/other/V3_other_121.stl",
+  "sketch": "Sketches/V3_other_121.svg",
+  "plan": "Plans/V3_other_121.json"
+}

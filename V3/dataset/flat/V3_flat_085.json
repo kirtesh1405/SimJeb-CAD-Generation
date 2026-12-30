@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_085",
+  "category": "flat",
+  "concept": "Hourglass plate + Study 30",
+  "volume_mm3": 73591.615,
+  "triangles": 2252,
+  "plan_novelty": 0.1671,
+  "cheek": 4,
+  "step": "dataset/flat/V3_flat_085.step",
+  "stl": "dataset/flat/V3_flat_085.stl",
+  "sketch": "Sketches/V3_flat_085.svg",
+  "plan": "Plans/V3_flat_085.json"
+}

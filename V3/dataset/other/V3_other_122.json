@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_122",
+  "category": "other",
+  "concept": "S bend + Tuning fork",
+  "volume_mm3": 77319.778,
+  "triangles": 2316,
+  "plan_novelty": 0.27667,
+  "cheek": 4,
+  "step": "dataset/other/V3_other_122.step",
+  "stl": "dataset/other/V3_other_122.stl",
+  "sketch": "Sketches/V3_other_122.svg",
+  "plan": "Plans/V3_other_122.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_010",
+  "category": "beam",
+  "concept": "Dogleg pair + Vierendeel",
+  "volume_mm3": 74438.881,
+  "triangles": 2340,
+  "plan_novelty": 0.36819,
+  "cheek": 4,
+  "step": "dataset/beam/V3_beam_010.step",
+  "stl": "dataset/beam/V3_beam_010.stl",
+  "sketch": "Sketches/V3_beam_010.svg",
+  "plan": "Plans/V3_beam_010.json"
+}

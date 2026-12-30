@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_184",
+  "category": "arch",
+  "concept": "Study 28 + High shoulder",
+  "volume_mm3": 94460.083,
+  "triangles": 2460,
+  "plan_novelty": 0.15131,
+  "cheek": 1,
+  "step": "dataset/arch/V3_arch_184.step",
+  "stl": "dataset/arch/V3_arch_184.stl",
+  "sketch": "Sketches/V3_arch_184.svg",
+  "plan": "Plans/V3_arch_184.json"
+}

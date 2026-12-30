@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_103",
+  "category": "block",
+  "concept": "Double terrace + Central pier",
+  "volume_mm3": 123686.761,
+  "triangles": 2272,
+  "plan_novelty": 0.13689,
+  "cheek": 0,
+  "step": "dataset/block/V3_block_103.step",
+  "stl": "dataset/block/V3_block_103.stl",
+  "sketch": "Sketches/V3_block_103.svg",
+  "plan": "Plans/V3_block_103.json"
+}

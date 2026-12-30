@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_155",
+  "category": "other",
+  "concept": "Infinity + Chain drive",
+  "volume_mm3": 80036.886,
+  "triangles": 2644,
+  "plan_novelty": 0.26616,
+  "cheek": 6,
+  "step": "dataset/other/V3_other_155.step",
+  "stl": "dataset/other/V3_other_155.stl",
+  "sketch": "Sketches/V3_other_155.svg",
+  "plan": "Plans/V3_other_155.json"
+}

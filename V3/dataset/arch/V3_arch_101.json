@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_101",
+  "category": "arch",
+  "concept": "Forked apex + Stepped crown",
+  "volume_mm3": 85214.038,
+  "triangles": 2416,
+  "plan_novelty": 0.17791,
+  "cheek": 5,
+  "step": "dataset/arch/V3_arch_101.step",
+  "stl": "dataset/arch/V3_arch_101.stl",
+  "sketch": "Sketches/V3_arch_101.svg",
+  "plan": "Plans/V3_arch_101.json"
+}

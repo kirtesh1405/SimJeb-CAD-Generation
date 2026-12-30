@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_082",
+  "category": "beam",
+  "concept": "Vierendeel + Spider",
+  "volume_mm3": 73600.622,
+  "triangles": 2308,
+  "plan_novelty": 0.26416,
+  "cheek": 0,
+  "step": "dataset/beam/V3_beam_082.step",
+  "stl": "dataset/beam/V3_beam_082.stl",
+  "sketch": "Sketches/V3_beam_082.svg",
+  "plan": "Plans/V3_beam_082.json"
+}

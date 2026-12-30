@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_125",
+  "category": "butterfly",
+  "concept": "Gull + Lacewing",
+  "volume_mm3": 91296.069,
+  "triangles": 2308,
+  "plan_novelty": 0.18192,
+  "cheek": 6,
+  "step": "dataset/butterfly/V3_butterfly_125.step",
+  "stl": "dataset/butterfly/V3_butterfly_125.stl",
+  "sketch": "Sketches/V3_butterfly_125.svg",
+  "plan": "Plans/V3_butterfly_125.json"
+}

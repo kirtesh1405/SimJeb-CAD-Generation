@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_087",
+  "category": "beam",
+  "concept": "Split ladder + Inverted fan",
+  "volume_mm3": 82087.38,
+  "triangles": 2276,
+  "plan_novelty": 0.25997,
+  "cheek": 0,
+  "step": "dataset/beam/V3_beam_087.step",
+  "stl": "dataset/beam/V3_beam_087.stl",
+  "sketch": "Sketches/V3_beam_087.svg",
+  "plan": "Plans/V3_beam_087.json"
+}

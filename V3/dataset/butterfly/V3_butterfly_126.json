@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_126",
+  "category": "butterfly",
+  "concept": "Study 28 + Swallowtail",
+  "volume_mm3": 78033.83,
+  "triangles": 2284,
+  "plan_novelty": 0.18165,
+  "cheek": 2,
+  "step": "dataset/butterfly/V3_butterfly_126.step",
+  "stl": "dataset/butterfly/V3_butterfly_126.stl",
+  "sketch": "Sketches/V3_butterfly_126.svg",
+  "plan": "Plans/V3_butterfly_126.json"
+}

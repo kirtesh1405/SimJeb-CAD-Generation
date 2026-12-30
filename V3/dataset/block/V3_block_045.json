@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_045",
+  "category": "block",
+  "concept": "Study 28 + Cast elbow",
+  "volume_mm3": 106931.743,
+  "triangles": 2272,
+  "plan_novelty": 0.18323,
+  "cheek": 2,
+  "step": "dataset/block/V3_block_045.step",
+  "stl": "dataset/block/V3_block_045.stl",
+  "sketch": "Sketches/V3_block_045.svg",
+  "plan": "Plans/V3_block_045.json"
+}

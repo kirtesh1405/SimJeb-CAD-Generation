@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_057",
+  "category": "block",
+  "concept": "Split mass + Study 28",
+  "volume_mm3": 113049.266,
+  "triangles": 2368,
+  "plan_novelty": 0.16568,
+  "cheek": 1,
+  "step": "dataset/block/V3_block_057.step",
+  "stl": "dataset/block/V3_block_057.stl",
+  "sketch": "Sketches/V3_block_057.svg",
+  "plan": "Plans/V3_block_057.json"
+}

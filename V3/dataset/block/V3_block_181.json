@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_181",
+  "category": "block",
+  "concept": "Portal block + Honeycomb plinth",
+  "volume_mm3": 108469.251,
+  "triangles": 2384,
+  "plan_novelty": 0.10933,
+  "cheek": 2,
+  "step": "dataset/block/V3_block_181.step",
+  "stl": "dataset/block/V3_block_181.stl",
+  "sketch": "Sketches/V3_block_181.svg",
+  "plan": "Plans/V3_block_181.json"
+}

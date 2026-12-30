@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_037",
+  "category": "butterfly",
+  "concept": "Split feathers + Pinched kite",
+  "volume_mm3": 70930.645,
+  "triangles": 2352,
+  "plan_novelty": 0.23202,
+  "cheek": 6,
+  "step": "dataset/butterfly/V3_butterfly_037.step",
+  "stl": "dataset/butterfly/V3_butterfly_037.stl",
+  "sketch": "Sketches/V3_butterfly_037.svg",
+  "plan": "Plans/V3_butterfly_037.json"
+}

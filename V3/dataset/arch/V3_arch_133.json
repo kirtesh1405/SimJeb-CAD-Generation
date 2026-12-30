@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_133",
+  "category": "arch",
+  "concept": "Double hump + Parallel vaults",
+  "volume_mm3": 98522.713,
+  "triangles": 2494,
+  "plan_novelty": 0.16647,
+  "cheek": 3,
+  "step": "dataset/arch/V3_arch_133.step",
+  "stl": "dataset/arch/V3_arch_133.stl",
+  "sketch": "Sketches/V3_arch_133.svg",
+  "plan": "Plans/V3_arch_133.json"
+}

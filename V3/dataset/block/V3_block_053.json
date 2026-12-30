@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_053",
+  "category": "block",
+  "concept": "Twin trenches + Double terrace",
+  "volume_mm3": 133641.782,
+  "triangles": 2344,
+  "plan_novelty": 0.16923,
+  "cheek": 6,
+  "step": "dataset/block/V3_block_053.step",
+  "stl": "dataset/block/V3_block_053.stl",
+  "sketch": "Sketches/V3_block_053.svg",
+  "plan": "Plans/V3_block_053.json"
+}

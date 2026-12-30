@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_075",
+  "category": "beam",
+  "concept": "Cantilever comb + Study 29",
+  "volume_mm3": 76258.614,
+  "triangles": 2316,
+  "plan_novelty": 0.26797,
+  "cheek": 7,
+  "step": "dataset/beam/V3_beam_075.step",
+  "stl": "dataset/beam/V3_beam_075.stl",
+  "sketch": "Sketches/V3_beam_075.svg",
+  "plan": "Plans/V3_beam_075.json"
+}

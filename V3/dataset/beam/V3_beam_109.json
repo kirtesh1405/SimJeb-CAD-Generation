@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_109",
+  "category": "beam",
+  "concept": "Woven rails + K truss",
+  "volume_mm3": 83017.52,
+  "triangles": 2268,
+  "plan_novelty": 0.2501,
+  "cheek": 0,
+  "step": "dataset/beam/V3_beam_109.step",
+  "stl": "dataset/beam/V3_beam_109.stl",
+  "sketch": "Sketches/V3_beam_109.svg",
+  "plan": "Plans/V3_beam_109.json"
+}

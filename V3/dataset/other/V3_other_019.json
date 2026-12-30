@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_019",
+  "category": "other",
+  "concept": "Study 27 + Bypass loop",
+  "volume_mm3": 91142.431,
+  "triangles": 2424,
+  "plan_novelty": 0.35321,
+  "cheek": 2,
+  "step": "dataset/other/V3_other_019.step",
+  "stl": "dataset/other/V3_other_019.stl",
+  "sketch": "Sketches/V3_other_019.svg",
+  "plan": "Plans/V3_other_019.json"
+}

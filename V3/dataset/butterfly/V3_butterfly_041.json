@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_041",
+  "category": "butterfly",
+  "concept": "Pinched kite + Study 29",
+  "volume_mm3": 76754.993,
+  "triangles": 2372,
+  "plan_novelty": 0.22587,
+  "cheek": 1,
+  "step": "dataset/butterfly/V3_butterfly_041.step",
+  "stl": "dataset/butterfly/V3_butterfly_041.stl",
+  "sketch": "Sketches/V3_butterfly_041.svg",
+  "plan": "Plans/V3_butterfly_041.json"
+}

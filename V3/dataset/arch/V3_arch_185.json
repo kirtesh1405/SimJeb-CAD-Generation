@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_185",
+  "category": "arch",
+  "concept": "Study 25 + Lancet",
+  "volume_mm3": 97298.212,
+  "triangles": 2416,
+  "plan_novelty": 0.1513,
+  "cheek": 2,
+  "step": "dataset/arch/V3_arch_185.step",
+  "stl": "dataset/arch/V3_arch_185.stl",
+  "sketch": "Sketches/V3_arch_185.svg",
+  "plan": "Plans/V3_arch_185.json"
+}

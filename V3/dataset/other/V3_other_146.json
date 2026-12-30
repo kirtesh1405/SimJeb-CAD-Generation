@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_146",
+  "category": "other",
+  "concept": "Bypass loop + Polygon wheel",
+  "volume_mm3": 90115.569,
+  "triangles": 2428,
+  "plan_novelty": 0.26965,
+  "cheek": 6,
+  "step": "dataset/other/V3_other_146.step",
+  "stl": "dataset/other/V3_other_146.stl",
+  "sketch": "Sketches/V3_other_146.svg",
+  "plan": "Plans/V3_other_146.json"
+}

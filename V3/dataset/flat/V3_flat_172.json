@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_172",
+  "category": "flat",
+  "concept": "Crescent edge + Hourglass plate",
+  "volume_mm3": 72192.247,
+  "triangles": 2292,
+  "plan_novelty": 0.13299,
+  "cheek": 1,
+  "step": "dataset/flat/V3_flat_172.step",
+  "stl": "dataset/flat/V3_flat_172.stl",
+  "sketch": "Sketches/V3_flat_172.svg",
+  "plan": "Plans/V3_flat_172.json"
+}

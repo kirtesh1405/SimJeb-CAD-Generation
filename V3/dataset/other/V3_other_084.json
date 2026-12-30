@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_084",
+  "category": "other",
+  "concept": "Study 30 + Tuning fork",
+  "volume_mm3": 76265.532,
+  "triangles": 2422,
+  "plan_novelty": 0.2927,
+  "cheek": 4,
+  "step": "dataset/other/V3_other_084.step",
+  "stl": "dataset/other/V3_other_084.stl",
+  "sketch": "Sketches/V3_other_084.svg",
+  "plan": "Plans/V3_other_084.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_033",
+  "category": "butterfly",
+  "concept": "Two stage wing + Flared delta",
+  "volume_mm3": 95011.452,
+  "triangles": 2268,
+  "plan_novelty": 0.23601,
+  "cheek": 5,
+  "step": "dataset/butterfly/V3_butterfly_033.step",
+  "stl": "dataset/butterfly/V3_butterfly_033.stl",
+  "sketch": "Sketches/V3_butterfly_033.svg",
+  "plan": "Plans/V3_butterfly_033.json"
+}

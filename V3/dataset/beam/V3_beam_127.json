@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_127",
+  "category": "beam",
+  "concept": "Warren truss + Woven rails",
+  "volume_mm3": 74859.804,
+  "triangles": 2324,
+  "plan_novelty": 0.23978,
+  "cheek": 7,
+  "step": "dataset/beam/V3_beam_127.step",
+  "stl": "dataset/beam/V3_beam_127.stl",
+  "sketch": "Sketches/V3_beam_127.svg",
+  "plan": "Plans/V3_beam_127.json"
+}

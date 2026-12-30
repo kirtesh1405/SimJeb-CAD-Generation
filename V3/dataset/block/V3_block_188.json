@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_188",
+  "category": "block",
+  "concept": "Study 28 + Central pier",
+  "volume_mm3": 133178.166,
+  "triangles": 2356,
+  "plan_novelty": 0.1082,
+  "cheek": 6,
+  "step": "dataset/block/V3_block_188.step",
+  "stl": "dataset/block/V3_block_188.stl",
+  "sketch": "Sketches/V3_block_188.svg",
+  "plan": "Plans/V3_block_188.json"
+}

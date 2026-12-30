@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_126",
+  "category": "other",
+  "concept": "Orbit + Planetary",
+  "volume_mm3": 72379.098,
+  "triangles": 2456,
+  "plan_novelty": 0.27592,
+  "cheek": 4,
+  "step": "dataset/other/V3_other_126.step",
+  "stl": "dataset/other/V3_other_126.stl",
+  "sketch": "Sketches/V3_other_126.svg",
+  "plan": "Plans/V3_other_126.json"
+}

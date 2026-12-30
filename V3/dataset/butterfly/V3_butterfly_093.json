@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_093",
+  "category": "butterfly",
+  "concept": "Flared delta + Fan lobes",
+  "volume_mm3": 89450.102,
+  "triangles": 2280,
+  "plan_novelty": 0.19415,
+  "cheek": 3,
+  "step": "dataset/butterfly/V3_butterfly_093.step",
+  "stl": "dataset/butterfly/V3_butterfly_093.stl",
+  "sketch": "Sketches/V3_butterfly_093.svg",
+  "plan": "Plans/V3_butterfly_093.json"
+}

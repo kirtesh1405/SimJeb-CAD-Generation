@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_073",
+  "category": "arch",
+  "concept": "Saddle bridge + Ribbed shell",
+  "volume_mm3": 112081.899,
+  "triangles": 2284,
+  "plan_novelty": 0.1926,
+  "cheek": 0,
+  "step": "dataset/arch/V3_arch_073.step",
+  "stl": "dataset/arch/V3_arch_073.stl",
+  "sketch": "Sketches/V3_arch_073.svg",
+  "plan": "Plans/V3_arch_073.json"
+}

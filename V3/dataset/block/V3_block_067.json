@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_067",
+  "category": "block",
+  "concept": "Honeycomb plinth + Twin towers",
+  "volume_mm3": 142191.185,
+  "triangles": 2360,
+  "plan_novelty": 0.15779,
+  "cheek": 1,
+  "step": "dataset/block/V3_block_067.step",
+  "stl": "dataset/block/V3_block_067.stl",
+  "sketch": "Sketches/V3_block_067.svg",
+  "plan": "Plans/V3_block_067.json"
+}

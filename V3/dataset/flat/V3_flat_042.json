@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_042",
+  "category": "flat",
+  "concept": "Diagonal neck + Swept blade",
+  "volume_mm3": 86373.415,
+  "triangles": 2208,
+  "plan_novelty": 0.20165,
+  "cheek": 0,
+  "step": "dataset/flat/V3_flat_042.step",
+  "stl": "dataset/flat/V3_flat_042.stl",
+  "sketch": "Sketches/V3_flat_042.svg",
+  "plan": "Plans/V3_flat_042.json"
+}

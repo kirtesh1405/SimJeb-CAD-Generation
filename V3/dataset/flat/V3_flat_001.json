@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_001",
+  "category": "flat",
+  "concept": "Keystone + Study 21",
+  "volume_mm3": 86515.788,
+  "triangles": 2232,
+  "plan_novelty": 1.0,
+  "cheek": 3,
+  "step": "dataset/flat/V3_flat_001.step",
+  "stl": "dataset/flat/V3_flat_001.stl",
+  "sketch": "Sketches/V3_flat_001.svg",
+  "plan": "Plans/V3_flat_001.json"
+}

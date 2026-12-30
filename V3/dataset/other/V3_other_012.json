@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_012",
+  "category": "other",
+  "concept": "Cross lattice + Orbit",
+  "volume_mm3": 76658.949,
+  "triangles": 2512,
+  "plan_novelty": 0.36443,
+  "cheek": 5,
+  "step": "dataset/other/V3_other_012.step",
+  "stl": "dataset/other/V3_other_012.stl",
+  "sketch": "Sketches/V3_other_012.svg",
+  "plan": "Plans/V3_other_012.json"
+}

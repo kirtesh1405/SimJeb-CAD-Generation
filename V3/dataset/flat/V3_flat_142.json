@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_142",
+  "category": "flat",
+  "concept": "Diagonal neck + Study 26",
+  "volume_mm3": 77364.316,
+  "triangles": 2284,
+  "plan_novelty": 0.14247,
+  "cheek": 2,
+  "step": "dataset/flat/V3_flat_142.step",
+  "stl": "dataset/flat/V3_flat_142.stl",
+  "sketch": "Sketches/V3_flat_142.svg",
+  "plan": "Plans/V3_flat_142.json"
+}

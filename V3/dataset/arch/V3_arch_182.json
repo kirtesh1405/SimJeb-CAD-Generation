@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_182",
+  "category": "arch",
+  "concept": "Bent arch + Center keel",
+  "volume_mm3": 106066.8,
+  "triangles": 2432,
+  "plan_novelty": 0.15175,
+  "cheek": 7,
+  "step": "dataset/arch/V3_arch_182.step",
+  "stl": "dataset/arch/V3_arch_182.stl",
+  "sketch": "Sketches/V3_arch_182.svg",
+  "plan": "Plans/V3_arch_182.json"
+}

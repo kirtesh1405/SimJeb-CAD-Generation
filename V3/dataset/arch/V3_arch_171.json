@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_171",
+  "category": "arch",
+  "concept": "Roman vault + Double hump",
+  "volume_mm3": 100483.773,
+  "triangles": 2488,
+  "plan_novelty": 0.15311,
+  "cheek": 5,
+  "step": "dataset/arch/V3_arch_171.step",
+  "stl": "dataset/arch/V3_arch_171.stl",
+  "sketch": "Sketches/V3_arch_171.svg",
+  "plan": "Plans/V3_arch_171.json"
+}

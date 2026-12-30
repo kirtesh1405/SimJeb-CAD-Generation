@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_164",
+  "category": "beam",
+  "concept": "Twin rails + Study 30",
+  "volume_mm3": 76116.537,
+  "triangles": 2180,
+  "plan_novelty": 0.22605,
+  "cheek": 0,
+  "step": "dataset/beam/V3_beam_164.step",
+  "stl": "dataset/beam/V3_beam_164.stl",
+  "sketch": "Sketches/V3_beam_164.svg",
+  "plan": "Plans/V3_beam_164.json"
+}

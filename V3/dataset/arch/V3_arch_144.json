@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_144",
+  "category": "arch",
+  "concept": "Double hump + Long gallery",
+  "volume_mm3": 105764.584,
+  "triangles": 2504,
+  "plan_novelty": 0.16137,
+  "cheek": 5,
+  "step": "dataset/arch/V3_arch_144.step",
+  "stl": "dataset/arch/V3_arch_144.stl",
+  "sketch": "Sketches/V3_arch_144.svg",
+  "plan": "Plans/V3_arch_144.json"
+}

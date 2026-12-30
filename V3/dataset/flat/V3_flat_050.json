@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_050",
+  "category": "flat",
+  "concept": "Study 22 + Study 25",
+  "volume_mm3": 82032.468,
+  "triangles": 2340,
+  "plan_novelty": 0.19442,
+  "cheek": 5,
+  "step": "dataset/flat/V3_flat_050.step",
+  "stl": "dataset/flat/V3_flat_050.stl",
+  "sketch": "Sketches/V3_flat_050.svg",
+  "plan": "Plans/V3_flat_050.json"
+}

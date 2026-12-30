@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_151",
+  "category": "other",
+  "concept": "Pinwheel + Study 28",
+  "volume_mm3": 74613.478,
+  "triangles": 2432,
+  "plan_novelty": 0.26759,
+  "cheek": 6,
+  "step": "dataset/other/V3_other_151.step",
+  "stl": "dataset/other/V3_other_151.stl",
+  "sketch": "Sketches/V3_other_151.svg",
+  "plan": "Plans/V3_other_151.json"
+}

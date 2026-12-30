@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_078",
+  "category": "other",
+  "concept": "Study 30 + Annular hub",
+  "volume_mm3": 73680.885,
+  "triangles": 2456,
+  "plan_novelty": 0.29576,
+  "cheek": 1,
+  "step": "dataset/other/V3_other_078.step",
+  "stl": "dataset/other/V3_other_078.stl",
+  "sketch": "Sketches/V3_other_078.svg",
+  "plan": "Plans/V3_other_078.json"
+}

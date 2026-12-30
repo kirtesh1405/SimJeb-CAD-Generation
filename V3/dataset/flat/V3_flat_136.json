@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_136",
+  "category": "flat",
+  "concept": "Swept blade + Hexagonal deck",
+  "volume_mm3": 81558.379,
+  "triangles": 2264,
+  "plan_novelty": 0.14465,
+  "cheek": 1,
+  "step": "dataset/flat/V3_flat_136.step",
+  "stl": "dataset/flat/V3_flat_136.stl",
+  "sketch": "Sketches/V3_flat_136.svg",
+  "plan": "Plans/V3_flat_136.json"
+}

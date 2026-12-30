@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_014",
+  "category": "other",
+  "concept": "Greek key + Lightning",
+  "volume_mm3": 74161.946,
+  "triangles": 2268,
+  "plan_novelty": 0.35832,
+  "cheek": 0,
+  "step": "dataset/other/V3_other_014.step",
+  "stl": "dataset/other/V3_other_014.stl",
+  "sketch": "Sketches/V3_other_014.svg",
+  "plan": "Plans/V3_other_014.json"
+}

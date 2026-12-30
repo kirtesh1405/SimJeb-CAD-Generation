@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_176",
+  "category": "flat",
+  "concept": "Crescent edge + Folded ribbon",
+  "volume_mm3": 88490.16,
+  "triangles": 2208,
+  "plan_novelty": 0.13218,
+  "cheek": 0,
+  "step": "dataset/flat/V3_flat_176.step",
+  "stl": "dataset/flat/V3_flat_176.stl",
+  "sketch": "Sketches/V3_flat_176.svg",
+  "plan": "Plans/V3_flat_176.json"
+}

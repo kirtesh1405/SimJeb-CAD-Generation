@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_093",
+  "category": "other",
+  "concept": "Planetary + Cross lattice",
+  "volume_mm3": 68242.127,
+  "triangles": 2508,
+  "plan_novelty": 0.28649,
+  "cheek": 1,
+  "step": "dataset/other/V3_other_093.step",
+  "stl": "dataset/other/V3_other_093.stl",
+  "sketch": "Sketches/V3_other_093.svg",
+  "plan": "Plans/V3_other_093.json"
+}

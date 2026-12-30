@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_168",
+  "category": "flat",
+  "concept": "Hexagonal deck + Diagonal neck",
+  "volume_mm3": 79744.007,
+  "triangles": 2296,
+  "plan_novelty": 0.13444,
+  "cheek": 7,
+  "step": "dataset/flat/V3_flat_168.step",
+  "stl": "dataset/flat/V3_flat_168.stl",
+  "sketch": "Sketches/V3_flat_168.svg",
+  "plan": "Plans/V3_flat_168.json"
+}

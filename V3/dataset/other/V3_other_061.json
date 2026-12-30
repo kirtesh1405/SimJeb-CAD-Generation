@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_061",
+  "category": "other",
+  "concept": "Trefoil + Polygon wheel",
+  "volume_mm3": 72882.45,
+  "triangles": 2500,
+  "plan_novelty": 0.30461,
+  "cheek": 1,
+  "step": "dataset/other/V3_other_061.step",
+  "stl": "dataset/other/V3_other_061.stl",
+  "sketch": "Sketches/V3_other_061.svg",
+  "plan": "Plans/V3_other_061.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_103",
+  "category": "arch",
+  "concept": "Stepped crown + Tied span",
+  "volume_mm3": 105489.707,
+  "triangles": 2476,
+  "plan_novelty": 0.17707,
+  "cheek": 0,
+  "step": "dataset/arch/V3_arch_103.step",
+  "stl": "dataset/arch/V3_arch_103.stl",
+  "sketch": "Sketches/V3_arch_103.svg",
+  "plan": "Plans/V3_arch_103.json"
+}

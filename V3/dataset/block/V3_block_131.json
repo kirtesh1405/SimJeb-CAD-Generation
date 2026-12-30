@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_131",
+  "category": "block",
+  "concept": "Offset spine + Study 21",
+  "volume_mm3": 103165.326,
+  "triangles": 2320,
+  "plan_novelty": 0.125,
+  "cheek": 6,
+  "step": "dataset/block/V3_block_131.step",
+  "stl": "dataset/block/V3_block_131.stl",
+  "sketch": "Sketches/V3_block_131.svg",
+  "plan": "Plans/V3_block_131.json"
+}

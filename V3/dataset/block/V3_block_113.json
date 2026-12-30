@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_113",
+  "category": "block",
+  "concept": "Deep channel + Study 22",
+  "volume_mm3": 140107.36,
+  "triangles": 2292,
+  "plan_novelty": 0.13305,
+  "cheek": 5,
+  "step": "dataset/block/V3_block_113.step",
+  "stl": "dataset/block/V3_block_113.stl",
+  "sketch": "Sketches/V3_block_113.svg",
+  "plan": "Plans/V3_block_113.json"
+}

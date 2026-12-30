@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_102",
+  "category": "beam",
+  "concept": "Study 30 + Forked spine",
+  "volume_mm3": 76214.318,
+  "triangles": 2252,
+  "plan_novelty": 0.25359,
+  "cheek": 3,
+  "step": "dataset/beam/V3_beam_102.step",
+  "stl": "dataset/beam/V3_beam_102.stl",
+  "sketch": "Sketches/V3_beam_102.svg",
+  "plan": "Plans/V3_beam_102.json"
+}

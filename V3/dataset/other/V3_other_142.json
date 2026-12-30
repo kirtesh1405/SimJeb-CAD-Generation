@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_142",
+  "category": "other",
+  "concept": "Pinwheel + Bypass loop",
+  "volume_mm3": 84983.412,
+  "triangles": 2460,
+  "plan_novelty": 0.27106,
+  "cheek": 4,
+  "step": "dataset/other/V3_other_142.step",
+  "stl": "dataset/other/V3_other_142.stl",
+  "sketch": "Sketches/V3_other_142.svg",
+  "plan": "Plans/V3_other_142.json"
+}

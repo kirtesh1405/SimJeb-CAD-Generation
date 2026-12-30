@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_113",
+  "category": "butterfly",
+  "concept": "Wing veins + Forked wings",
+  "volume_mm3": 82653.782,
+  "triangles": 2332,
+  "plan_novelty": 0.18693,
+  "cheek": 3,
+  "step": "dataset/butterfly/V3_butterfly_113.step",
+  "stl": "dataset/butterfly/V3_butterfly_113.stl",
+  "sketch": "Sketches/V3_butterfly_113.svg",
+  "plan": "Plans/V3_butterfly_113.json"
+}

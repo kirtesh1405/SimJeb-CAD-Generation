@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_200",
+  "category": "arch",
+  "concept": "Forked apex + Study 26",
+  "volume_mm3": 95523.256,
+  "triangles": 2532,
+  "plan_novelty": 0.14726,
+  "cheek": 6,
+  "step": "dataset/arch/V3_arch_200.step",
+  "stl": "dataset/arch/V3_arch_200.stl",
+  "sketch": "Sketches/V3_arch_200.svg",
+  "plan": "Plans/V3_arch_200.json"
+}

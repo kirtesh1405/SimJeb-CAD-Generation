@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_145",
+  "category": "arch",
+  "concept": "Study 29 + Saddle bridge",
+  "volume_mm3": 97982.813,
+  "triangles": 2540,
+  "plan_novelty": 0.16132,
+  "cheek": 2,
+  "step": "dataset/arch/V3_arch_145.step",
+  "stl": "dataset/arch/V3_arch_145.stl",
+  "sketch": "Sketches/V3_arch_145.svg",
+  "plan": "Plans/V3_arch_145.json"
+}

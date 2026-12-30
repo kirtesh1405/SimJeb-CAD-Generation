@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_142",
+  "category": "arch",
+  "concept": "Forked apex + Roman vault",
+  "volume_mm3": 95628.555,
+  "triangles": 2384,
+  "plan_novelty": 0.16253,
+  "cheek": 0,
+  "step": "dataset/arch/V3_arch_142.step",
+  "stl": "dataset/arch/V3_arch_142.stl",
+  "sketch": "Sketches/V3_arch_142.svg",
+  "plan": "Plans/V3_arch_142.json"
+}

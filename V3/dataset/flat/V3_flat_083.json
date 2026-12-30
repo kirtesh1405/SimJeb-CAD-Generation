@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_083",
+  "category": "flat",
+  "concept": "Hourglass plate + Twin bays",
+  "volume_mm3": 85835.69,
+  "triangles": 2300,
+  "plan_novelty": 0.16731,
+  "cheek": 2,
+  "step": "dataset/flat/V3_flat_083.step",
+  "stl": "dataset/flat/V3_flat_083.stl",
+  "sketch": "Sketches/V3_flat_083.svg",
+  "plan": "Plans/V3_flat_083.json"
+}

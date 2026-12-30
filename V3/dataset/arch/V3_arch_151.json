@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_151",
+  "category": "arch",
+  "concept": "Open arcade + Parallel vaults",
+  "volume_mm3": 96717.668,
+  "triangles": 2512,
+  "plan_novelty": 0.1602,
+  "cheek": 5,
+  "step": "dataset/arch/V3_arch_151.step",
+  "stl": "dataset/arch/V3_arch_151.stl",
+  "sketch": "Sketches/V3_arch_151.svg",
+  "plan": "Plans/V3_arch_151.json"
+}

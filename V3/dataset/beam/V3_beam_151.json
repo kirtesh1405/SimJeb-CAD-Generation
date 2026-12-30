@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_151",
+  "category": "beam",
+  "concept": "Study 24 + Double Y",
+  "volume_mm3": 72745.162,
+  "triangles": 2320,
+  "plan_novelty": 0.23255,
+  "cheek": 6,
+  "step": "dataset/beam/V3_beam_151.step",
+  "stl": "dataset/beam/V3_beam_151.stl",
+  "sketch": "Sketches/V3_beam_151.svg",
+  "plan": "Plans/V3_beam_151.json"
+}

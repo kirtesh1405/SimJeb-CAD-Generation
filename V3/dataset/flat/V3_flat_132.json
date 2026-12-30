@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_132",
+  "category": "flat",
+  "concept": "Crowned slot + Study 29",
+  "volume_mm3": 82099.509,
+  "triangles": 2328,
+  "plan_novelty": 0.14582,
+  "cheek": 7,
+  "step": "dataset/flat/V3_flat_132.step",
+  "stl": "dataset/flat/V3_flat_132.stl",
+  "sketch": "Sketches/V3_flat_132.svg",
+  "plan": "Plans/V3_flat_132.json"
+}

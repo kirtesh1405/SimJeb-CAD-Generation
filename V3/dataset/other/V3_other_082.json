@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_082",
+  "category": "other",
+  "concept": "Lightning + S bend",
+  "volume_mm3": 82549.678,
+  "triangles": 2296,
+  "plan_novelty": 0.29382,
+  "cheek": 0,
+  "step": "dataset/other/V3_other_082.step",
+  "stl": "dataset/other/V3_other_082.stl",
+  "sketch": "Sketches/V3_other_082.svg",
+  "plan": "Plans/V3_other_082.json"
+}

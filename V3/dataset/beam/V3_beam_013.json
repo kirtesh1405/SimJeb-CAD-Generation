@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_013",
+  "category": "beam",
+  "concept": "Study 23 + Dogleg pair",
+  "volume_mm3": 79026.604,
+  "triangles": 2316,
+  "plan_novelty": 0.35475,
+  "cheek": 7,
+  "step": "dataset/beam/V3_beam_013.step",
+  "stl": "dataset/beam/V3_beam_013.stl",
+  "sketch": "Sketches/V3_beam_013.svg",
+  "plan": "Plans/V3_beam_013.json"
+}

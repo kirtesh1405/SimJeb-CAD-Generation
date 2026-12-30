@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_062",
+  "category": "flat",
+  "concept": "Window frame + Twin bays",
+  "volume_mm3": 88600.262,
+  "triangles": 2332,
+  "plan_novelty": 0.17892,
+  "cheek": 6,
+  "step": "dataset/flat/V3_flat_062.step",
+  "stl": "dataset/flat/V3_flat_062.stl",
+  "sketch": "Sketches/V3_flat_062.svg",
+  "plan": "Plans/V3_flat_062.json"
+}

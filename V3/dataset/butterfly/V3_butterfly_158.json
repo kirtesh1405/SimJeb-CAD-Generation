@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_158",
+  "category": "butterfly",
+  "concept": "Study 23 + Wing veins",
+  "volume_mm3": 76288.875,
+  "triangles": 2364,
+  "plan_novelty": 0.17243,
+  "cheek": 1,
+  "step": "dataset/butterfly/V3_butterfly_158.step",
+  "stl": "dataset/butterfly/V3_butterfly_158.stl",
+  "sketch": "Sketches/V3_butterfly_158.svg",
+  "plan": "Plans/V3_butterfly_158.json"
+}

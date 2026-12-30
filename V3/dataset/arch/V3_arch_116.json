@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_116",
+  "category": "arch",
+  "concept": "Study 29 + Long gallery",
+  "volume_mm3": 110309.618,
+  "triangles": 2518,
+  "plan_novelty": 0.17314,
+  "cheek": 7,
+  "step": "dataset/arch/V3_arch_116.step",
+  "stl": "dataset/arch/V3_arch_116.stl",
+  "sketch": "Sketches/V3_arch_116.svg",
+  "plan": "Plans/V3_arch_116.json"
+}

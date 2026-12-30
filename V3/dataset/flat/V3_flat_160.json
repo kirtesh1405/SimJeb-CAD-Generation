@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_160",
+  "category": "flat",
+  "concept": "Chevron cut + Hexagonal deck",
+  "volume_mm3": 78960.213,
+  "triangles": 2328,
+  "plan_novelty": 0.13812,
+  "cheek": 7,
+  "step": "dataset/flat/V3_flat_160.step",
+  "stl": "dataset/flat/V3_flat_160.stl",
+  "sketch": "Sketches/V3_flat_160.svg",
+  "plan": "Plans/V3_flat_160.json"
+}

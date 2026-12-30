@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_121",
+  "category": "beam",
+  "concept": "Woven rails + Offset mast",
+  "volume_mm3": 75538.865,
+  "triangles": 2324,
+  "plan_novelty": 0.24416,
+  "cheek": 6,
+  "step": "dataset/beam/V3_beam_121.step",
+  "stl": "dataset/beam/V3_beam_121.stl",
+  "sketch": "Sketches/V3_beam_121.svg",
+  "plan": "Plans/V3_beam_121.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_060",
+  "category": "butterfly",
+  "concept": "Split feathers + Fan lobes",
+  "volume_mm3": 74053.931,
+  "triangles": 2352,
+  "plan_novelty": 0.20955,
+  "cheek": 2,
+  "step": "dataset/butterfly/V3_butterfly_060.step",
+  "stl": "dataset/butterfly/V3_butterfly_060.stl",
+  "sketch": "Sketches/V3_butterfly_060.svg",
+  "plan": "Plans/V3_butterfly_060.json"
+}

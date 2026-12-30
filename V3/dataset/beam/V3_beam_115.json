@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_115",
+  "category": "beam",
+  "concept": "Dogleg pair + Spider",
+  "volume_mm3": 71015.881,
+  "triangles": 2308,
+  "plan_novelty": 0.2472,
+  "cheek": 1,
+  "step": "dataset/beam/V3_beam_115.step",
+  "stl": "dataset/beam/V3_beam_115.stl",
+  "sketch": "Sketches/V3_beam_115.svg",
+  "plan": "Plans/V3_beam_115.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_168",
+  "category": "block",
+  "concept": "Central pier + Double terrace",
+  "volume_mm3": 114791.309,
+  "triangles": 2328,
+  "plan_novelty": 0.11326,
+  "cheek": 7,
+  "step": "dataset/block/V3_block_168.step",
+  "stl": "dataset/block/V3_block_168.stl",
+  "sketch": "Sketches/V3_block_168.svg",
+  "plan": "Plans/V3_block_168.json"
+}

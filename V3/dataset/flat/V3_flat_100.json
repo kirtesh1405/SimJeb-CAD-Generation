@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_100",
+  "category": "flat",
+  "concept": "Hexagonal deck + Folded ribbon",
+  "volume_mm3": 82851.035,
+  "triangles": 2292,
+  "plan_novelty": 0.15671,
+  "cheek": 7,
+  "step": "dataset/flat/V3_flat_100.step",
+  "stl": "dataset/flat/V3_flat_100.stl",
+  "sketch": "Sketches/V3_flat_100.svg",
+  "plan": "Plans/V3_flat_100.json"
+}

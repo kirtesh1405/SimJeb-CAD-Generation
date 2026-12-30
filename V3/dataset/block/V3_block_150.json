@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_150",
+  "category": "block",
+  "concept": "Honeycomb plinth + Helical step",
+  "volume_mm3": 104213.236,
+  "triangles": 2352,
+  "plan_novelty": 0.11964,
+  "cheek": 7,
+  "step": "dataset/block/V3_block_150.step",
+  "stl": "dataset/block/V3_block_150.stl",
+  "sketch": "Sketches/V3_block_150.svg",
+  "plan": "Plans/V3_block_150.json"
+}

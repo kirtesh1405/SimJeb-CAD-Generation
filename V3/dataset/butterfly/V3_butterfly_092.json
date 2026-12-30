@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_092",
+  "category": "butterfly",
+  "concept": "Study 23 + Study 27",
+  "volume_mm3": 75920.086,
+  "triangles": 2292,
+  "plan_novelty": 0.19451,
+  "cheek": 4,
+  "step": "dataset/butterfly/V3_butterfly_092.step",
+  "stl": "dataset/butterfly/V3_butterfly_092.stl",
+  "sketch": "Sketches/V3_butterfly_092.svg",
+  "plan": "Plans/V3_butterfly_092.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_170",
+  "category": "flat",
+  "concept": "Long oval slot + Window frame",
+  "volume_mm3": 74654.818,
+  "triangles": 2276,
+  "plan_novelty": 0.13324,
+  "cheek": 5,
+  "step": "dataset/flat/V3_flat_170.step",
+  "stl": "dataset/flat/V3_flat_170.stl",
+  "sketch": "Sketches/V3_flat_170.svg",
+  "plan": "Plans/V3_flat_170.json"
+}

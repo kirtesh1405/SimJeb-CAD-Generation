@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_129",
+  "category": "block",
+  "concept": "Split mass + Offset spine",
+  "volume_mm3": 131377.068,
+  "triangles": 2248,
+  "plan_novelty": 0.12576,
+  "cheek": 1,
+  "step": "dataset/block/V3_block_129.step",
+  "stl": "dataset/block/V3_block_129.stl",
+  "sketch": "Sketches/V3_block_129.svg",
+  "plan": "Plans/V3_block_129.json"
+}

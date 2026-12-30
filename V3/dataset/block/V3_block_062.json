@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_062",
+  "category": "block",
+  "concept": "Offset spine + Cast elbow",
+  "volume_mm3": 110284.227,
+  "triangles": 2116,
+  "plan_novelty": 0.16372,
+  "cheek": 0,
+  "step": "dataset/block/V3_block_062.step",
+  "stl": "dataset/block/V3_block_062.stl",
+  "sketch": "Sketches/V3_block_062.svg",
+  "plan": "Plans/V3_block_062.json"
+}

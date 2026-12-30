@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_148",
+  "category": "block",
+  "concept": "Study 29 + Tapered buttress",
+  "volume_mm3": 141226.424,
+  "triangles": 2348,
+  "plan_novelty": 0.11989,
+  "cheek": 6,
+  "step": "dataset/block/V3_block_148.step",
+  "stl": "dataset/block/V3_block_148.stl",
+  "sketch": "Sketches/V3_block_148.svg",
+  "plan": "Plans/V3_block_148.json"
+}

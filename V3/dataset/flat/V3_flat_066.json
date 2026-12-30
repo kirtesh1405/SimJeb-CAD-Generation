@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_066",
+  "category": "flat",
+  "concept": "Triangular portal + Split tail",
+  "volume_mm3": 81615.118,
+  "triangles": 2248,
+  "plan_novelty": 0.17683,
+  "cheek": 5,
+  "step": "dataset/flat/V3_flat_066.step",
+  "stl": "dataset/flat/V3_flat_066.stl",
+  "sketch": "Sketches/V3_flat_066.svg",
+  "plan": "Plans/V3_flat_066.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_200",
+  "category": "butterfly",
+  "concept": "Forked wings + Study 22",
+  "volume_mm3": 75340.291,
+  "triangles": 2296,
+  "plan_novelty": 0.15955,
+  "cheek": 5,
+  "step": "dataset/butterfly/V3_butterfly_200.step",
+  "stl": "dataset/butterfly/V3_butterfly_200.stl",
+  "sketch": "Sketches/V3_butterfly_200.svg",
+  "plan": "Plans/V3_butterfly_200.json"
+}

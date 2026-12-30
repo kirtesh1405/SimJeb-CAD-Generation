@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_188",
+  "category": "arch",
+  "concept": "Flying buttress + Bent arch",
+  "volume_mm3": 84411.432,
+  "triangles": 2492,
+  "plan_novelty": 0.15083,
+  "cheek": 1,
+  "step": "dataset/arch/V3_arch_188.step",
+  "stl": "dataset/arch/V3_arch_188.stl",
+  "sketch": "Sketches/V3_arch_188.svg",
+  "plan": "Plans/V3_arch_188.json"
+}

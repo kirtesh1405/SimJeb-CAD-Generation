@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_015",
+  "category": "flat",
+  "concept": "Triangular portal + Stepped flange",
+  "volume_mm3": 73412.705,
+  "triangles": 2292,
+  "plan_novelty": 0.23764,
+  "cheek": 4,
+  "step": "dataset/flat/V3_flat_015.step",
+  "stl": "dataset/flat/V3_flat_015.stl",
+  "sketch": "Sketches/V3_flat_015.svg",
+  "plan": "Plans/V3_flat_015.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_091",
+  "category": "block",
+  "concept": "Double terrace + Tapered buttress",
+  "volume_mm3": 97802.22,
+  "triangles": 2324,
+  "plan_novelty": 0.14533,
+  "cheek": 4,
+  "step": "dataset/block/V3_block_091.step",
+  "stl": "dataset/block/V3_block_091.stl",
+  "sketch": "Sketches/V3_block_091.svg",
+  "plan": "Plans/V3_block_091.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_186",
+  "category": "arch",
+  "concept": "Double hump + Twin lancets",
+  "volume_mm3": 89497.52,
+  "triangles": 2492,
+  "plan_novelty": 0.1512,
+  "cheek": 1,
+  "step": "dataset/arch/V3_arch_186.step",
+  "stl": "dataset/arch/V3_arch_186.stl",
+  "sketch": "Sketches/V3_arch_186.svg",
+  "plan": "Plans/V3_arch_186.json"
+}

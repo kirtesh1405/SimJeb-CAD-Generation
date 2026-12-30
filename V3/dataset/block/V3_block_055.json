@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_055",
+  "category": "block",
+  "concept": "Blind courtyard + Twin towers",
+  "volume_mm3": 92290.778,
+  "triangles": 2308,
+  "plan_novelty": 0.16871,
+  "cheek": 3,
+  "step": "dataset/block/V3_block_055.step",
+  "stl": "dataset/block/V3_block_055.stl",
+  "sketch": "Sketches/V3_block_055.svg",
+  "plan": "Plans/V3_block_055.json"
+}

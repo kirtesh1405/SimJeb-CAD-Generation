@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_152",
+  "category": "block",
+  "concept": "Honeycomb plinth + Study 25",
+  "volume_mm3": 122994.671,
+  "triangles": 2464,
+  "plan_novelty": 0.11893,
+  "cheek": 7,
+  "step": "dataset/block/V3_block_152.step",
+  "stl": "dataset/block/V3_block_152.stl",
+  "sketch": "Sketches/V3_block_152.svg",
+  "plan": "Plans/V3_block_152.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_132",
+  "category": "beam",
+  "concept": "Study 21 + K truss",
+  "volume_mm3": 76126.13,
+  "triangles": 2308,
+  "plan_novelty": 0.23861,
+  "cheek": 2,
+  "step": "dataset/beam/V3_beam_132.step",
+  "stl": "dataset/beam/V3_beam_132.stl",
+  "sketch": "Sketches/V3_beam_132.svg",
+  "plan": "Plans/V3_beam_132.json"
+}

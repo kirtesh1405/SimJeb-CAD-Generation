@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_156",
+  "category": "other",
+  "concept": "Annular hub + Chain drive",
+  "volume_mm3": 76853.851,
+  "triangles": 2572,
+  "plan_novelty": 0.26608,
+  "cheek": 7,
+  "step": "dataset/other/V3_other_156.step",
+  "stl": "dataset/other/V3_other_156.stl",
+  "sketch": "Sketches/V3_other_156.svg",
+  "plan": "Plans/V3_other_156.json"
+}

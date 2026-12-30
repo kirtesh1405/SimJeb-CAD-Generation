@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_105",
+  "category": "block",
+  "concept": "Split wedge + Double terrace",
+  "volume_mm3": 98140.198,
+  "triangles": 2348,
+  "plan_novelty": 0.13604,
+  "cheek": 4,
+  "step": "dataset/block/V3_block_105.step",
+  "stl": "dataset/block/V3_block_105.stl",
+  "sketch": "Sketches/V3_block_105.svg",
+  "plan": "Plans/V3_block_105.json"
+}

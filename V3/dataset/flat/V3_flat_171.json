@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_171",
+  "category": "flat",
+  "concept": "Hexagonal deck + Asymmetric tray",
+  "volume_mm3": 76916.323,
+  "triangles": 2268,
+  "plan_novelty": 0.13306,
+  "cheek": 4,
+  "step": "dataset/flat/V3_flat_171.step",
+  "stl": "dataset/flat/V3_flat_171.stl",
+  "sketch": "Sketches/V3_flat_171.svg",
+  "plan": "Plans/V3_flat_171.json"
+}

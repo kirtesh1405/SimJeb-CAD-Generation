@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_037",
+  "category": "arch",
+  "concept": "Long gallery + Center keel",
+  "volume_mm3": 92309.993,
+  "triangles": 2624,
+  "plan_novelty": 0.22457,
+  "cheek": 6,
+  "step": "dataset/arch/V3_arch_037.step",
+  "stl": "dataset/arch/V3_arch_037.stl",
+  "sketch": "Sketches/V3_arch_037.svg",
+  "plan": "Plans/V3_arch_037.json"
+}

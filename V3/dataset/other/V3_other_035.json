@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_035",
+  "category": "other",
+  "concept": "Bypass loop + S bend",
+  "volume_mm3": 84475.682,
+  "triangles": 2424,
+  "plan_novelty": 0.32708,
+  "cheek": 5,
+  "step": "dataset/other/V3_other_035.step",
+  "stl": "dataset/other/V3_other_035.stl",
+  "sketch": "Sketches/V3_other_035.svg",
+  "plan": "Plans/V3_other_035.json"
+}

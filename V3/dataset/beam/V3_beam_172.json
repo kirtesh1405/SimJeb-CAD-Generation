@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_172",
+  "category": "beam",
+  "concept": "Vierendeel + K truss",
+  "volume_mm3": 82345.033,
+  "triangles": 2292,
+  "plan_novelty": 0.22453,
+  "cheek": 0,
+  "step": "dataset/beam/V3_beam_172.step",
+  "stl": "dataset/beam/V3_beam_172.stl",
+  "sketch": "Sketches/V3_beam_172.svg",
+  "plan": "Plans/V3_beam_172.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_154",
+  "category": "beam",
+  "concept": "Spider + Study 30",
+  "volume_mm3": 76402.98,
+  "triangles": 2268,
+  "plan_novelty": 0.22997,
+  "cheek": 4,
+  "step": "dataset/beam/V3_beam_154.step",
+  "stl": "dataset/beam/V3_beam_154.stl",
+  "sketch": "Sketches/V3_beam_154.svg",
+  "plan": "Plans/V3_beam_154.json"
+}

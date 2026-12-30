@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_181",
+  "category": "other",
+  "concept": "Study 25 + Infinity",
+  "volume_mm3": 72925.696,
+  "triangles": 2480,
+  "plan_novelty": 0.25852,
+  "cheek": 4,
+  "step": "dataset/other/V3_other_181.step",
+  "stl": "dataset/other/V3_other_181.stl",
+  "sketch": "Sketches/V3_other_181.svg",
+  "plan": "Plans/V3_other_181.json"
+}

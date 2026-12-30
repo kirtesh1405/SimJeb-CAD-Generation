@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_191",
+  "category": "other",
+  "concept": "Trefoil + Tuning fork",
+  "volume_mm3": 68183.86,
+  "triangles": 2484,
+  "plan_novelty": 0.25584,
+  "cheek": 1,
+  "step": "dataset/other/V3_other_191.step",
+  "stl": "dataset/other/V3_other_191.stl",
+  "sketch": "Sketches/V3_other_191.svg",
+  "plan": "Plans/V3_other_191.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_100",
+  "category": "arch",
+  "concept": "Flying buttress + Center keel",
+  "volume_mm3": 87360.242,
+  "triangles": 2472,
+  "plan_novelty": 0.17817,
+  "cheek": 1,
+  "step": "dataset/arch/V3_arch_100.step",
+  "stl": "dataset/arch/V3_arch_100.stl",
+  "sketch": "Sketches/V3_arch_100.svg",
+  "plan": "Plans/V3_arch_100.json"
+}

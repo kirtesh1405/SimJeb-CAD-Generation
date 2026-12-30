@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_065",
+  "category": "flat",
+  "concept": "Study 25 + Keystone",
+  "volume_mm3": 87927.727,
+  "triangles": 2260,
+  "plan_novelty": 0.17712,
+  "cheek": 3,
+  "step": "dataset/flat/V3_flat_065.step",
+  "stl": "dataset/flat/V3_flat_065.stl",
+  "sketch": "Sketches/V3_flat_065.svg",
+  "plan": "Plans/V3_flat_065.json"
+}

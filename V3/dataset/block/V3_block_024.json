@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_024",
+  "category": "block",
+  "concept": "Split mass + Split wedge",
+  "volume_mm3": 108093.53,
+  "triangles": 2316,
+  "plan_novelty": 0.21528,
+  "cheek": 2,
+  "step": "dataset/block/V3_block_024.step",
+  "stl": "dataset/block/V3_block_024.stl",
+  "sketch": "Sketches/V3_block_024.svg",
+  "plan": "Plans/V3_block_024.json"
+}

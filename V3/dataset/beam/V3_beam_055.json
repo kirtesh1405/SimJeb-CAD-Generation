@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_055",
+  "category": "beam",
+  "concept": "Vierendeel + Split ladder",
+  "volume_mm3": 81331.885,
+  "triangles": 2468,
+  "plan_novelty": 0.28256,
+  "cheek": 7,
+  "step": "dataset/beam/V3_beam_055.step",
+  "stl": "dataset/beam/V3_beam_055.stl",
+  "sketch": "Sketches/V3_beam_055.svg",
+  "plan": "Plans/V3_beam_055.json"
+}

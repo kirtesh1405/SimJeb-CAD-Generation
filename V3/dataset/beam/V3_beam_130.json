@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_130",
+  "category": "beam",
+  "concept": "Spider + Split ladder",
+  "volume_mm3": 84979.393,
+  "triangles": 2320,
+  "plan_novelty": 0.23911,
+  "cheek": 0,
+  "step": "dataset/beam/V3_beam_130.step",
+  "stl": "dataset/beam/V3_beam_130.stl",
+  "sketch": "Sketches/V3_beam_130.svg",
+  "plan": "Plans/V3_beam_130.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_052",
+  "category": "flat",
+  "concept": "Hexagonal deck + Crescent edge",
+  "volume_mm3": 80076.603,
+  "triangles": 2328,
+  "plan_novelty": 0.19205,
+  "cheek": 7,
+  "step": "dataset/flat/V3_flat_052.step",
+  "stl": "dataset/flat/V3_flat_052.stl",
+  "sketch": "Sketches/V3_flat_052.svg",
+  "plan": "Plans/V3_flat_052.json"
+}

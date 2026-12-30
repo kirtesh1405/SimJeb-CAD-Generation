@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_075",
+  "category": "arch",
+  "concept": "Double hump + Open arcade",
+  "volume_mm3": 97567.559,
+  "triangles": 2584,
+  "plan_novelty": 0.19163,
+  "cheek": 4,
+  "step": "dataset/arch/V3_arch_075.step",
+  "stl": "dataset/arch/V3_arch_075.stl",
+  "sketch": "Sketches/V3_arch_075.svg",
+  "plan": "Plans/V3_arch_075.json"
+}

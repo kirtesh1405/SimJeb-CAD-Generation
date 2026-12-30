@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_017",
+  "category": "beam",
+  "concept": "Double Y + Warren truss",
+  "volume_mm3": 81275.715,
+  "triangles": 2288,
+  "plan_novelty": 0.34092,
+  "cheek": 5,
+  "step": "dataset/beam/V3_beam_017.step",
+  "stl": "dataset/beam/V3_beam_017.stl",
+  "sketch": "Sketches/V3_beam_017.svg",
+  "plan": "Plans/V3_beam_017.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_022",
+  "category": "butterfly",
+  "concept": "Flared delta + Study 21",
+  "volume_mm3": 82069.074,
+  "triangles": 2288,
+  "plan_novelty": 0.25592,
+  "cheek": 3,
+  "step": "dataset/butterfly/V3_butterfly_022.step",
+  "stl": "dataset/butterfly/V3_butterfly_022.stl",
+  "sketch": "Sketches/V3_butterfly_022.svg",
+  "plan": "Plans/V3_butterfly_022.json"
+}

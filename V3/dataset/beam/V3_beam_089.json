@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_089",
+  "category": "beam",
+  "concept": "Diamond bridge + Cantilever comb",
+  "volume_mm3": 68716.341,
+  "triangles": 2236,
+  "plan_novelty": 0.25729,
+  "cheek": 4,
+  "step": "dataset/beam/V3_beam_089.step",
+  "stl": "dataset/beam/V3_beam_089.stl",
+  "sketch": "Sketches/V3_beam_089.svg",
+  "plan": "Plans/V3_beam_089.json"
+}

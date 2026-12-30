@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_155",
+  "category": "flat",
+  "concept": "Notched shield + Folded ribbon",
+  "volume_mm3": 79703.462,
+  "triangles": 2296,
+  "plan_novelty": 0.1394,
+  "cheek": 7,
+  "step": "dataset/flat/V3_flat_155.step",
+  "stl": "dataset/flat/V3_flat_155.stl",
+  "sketch": "Sketches/V3_flat_155.svg",
+  "plan": "Plans/V3_flat_155.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_091",
+  "category": "beam",
+  "concept": "Warren truss + Study 22",
+  "volume_mm3": 65661.764,
+  "triangles": 2352,
+  "plan_novelty": 0.25659,
+  "cheek": 1,
+  "step": "dataset/beam/V3_beam_091.step",
+  "stl": "dataset/beam/V3_beam_091.stl",
+  "sketch": "Sketches/V3_beam_091.svg",
+  "plan": "Plans/V3_beam_091.json"
+}

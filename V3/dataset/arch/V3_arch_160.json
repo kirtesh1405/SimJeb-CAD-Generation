@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_160",
+  "category": "arch",
+  "concept": "Low bow + Ribbed shell",
+  "volume_mm3": 99131.843,
+  "triangles": 2440,
+  "plan_novelty": 0.15703,
+  "cheek": 7,
+  "step": "dataset/arch/V3_arch_160.step",
+  "stl": "dataset/arch/V3_arch_160.stl",
+  "sketch": "Sketches/V3_arch_160.svg",
+  "plan": "Plans/V3_arch_160.json"
+}

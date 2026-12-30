@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_173",
+  "category": "arch",
+  "concept": "Long gallery + Study 23",
+  "volume_mm3": 105781.658,
+  "triangles": 2392,
+  "plan_novelty": 0.15275,
+  "cheek": 0,
+  "step": "dataset/arch/V3_arch_173.step",
+  "stl": "dataset/arch/V3_arch_173.stl",
+  "sketch": "Sketches/V3_arch_173.svg",
+  "plan": "Plans/V3_arch_173.json"
+}

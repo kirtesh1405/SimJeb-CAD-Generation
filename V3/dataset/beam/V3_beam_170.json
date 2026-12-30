@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_170",
+  "category": "beam",
+  "concept": "Split ladder + Single elbow",
+  "volume_mm3": 75097.394,
+  "triangles": 2336,
+  "plan_novelty": 0.2251,
+  "cheek": 1,
+  "step": "dataset/beam/V3_beam_170.step",
+  "stl": "dataset/beam/V3_beam_170.stl",
+  "sketch": "Sketches/V3_beam_170.svg",
+  "plan": "Plans/V3_beam_170.json"
+}

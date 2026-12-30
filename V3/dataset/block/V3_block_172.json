@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_172",
+  "category": "block",
+  "concept": "Cast elbow + Twin trenches",
+  "volume_mm3": 149115.552,
+  "triangles": 2192,
+  "plan_novelty": 0.11219,
+  "cheek": 1,
+  "step": "dataset/block/V3_block_172.step",
+  "stl": "dataset/block/V3_block_172.stl",
+  "sketch": "Sketches/V3_block_172.svg",
+  "plan": "Plans/V3_block_172.json"
+}

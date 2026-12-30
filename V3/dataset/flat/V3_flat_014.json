@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_014",
+  "category": "flat",
+  "concept": "Triangular portal + Pillar pair",
+  "volume_mm3": 86501.421,
+  "triangles": 2312,
+  "plan_novelty": 0.24552,
+  "cheek": 3,
+  "step": "dataset/flat/V3_flat_014.step",
+  "stl": "dataset/flat/V3_flat_014.stl",
+  "sketch": "Sketches/V3_flat_014.svg",
+  "plan": "Plans/V3_flat_014.json"
+}

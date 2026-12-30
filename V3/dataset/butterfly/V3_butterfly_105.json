@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_105",
+  "category": "butterfly",
+  "concept": "Wing veins + Study 25",
+  "volume_mm3": 80247.987,
+  "triangles": 2280,
+  "plan_novelty": 0.18922,
+  "cheek": 0,
+  "step": "dataset/butterfly/V3_butterfly_105.step",
+  "stl": "dataset/butterfly/V3_butterfly_105.stl",
+  "sketch": "Sketches/V3_butterfly_105.svg",
+  "plan": "Plans/V3_butterfly_105.json"
+}

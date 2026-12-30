@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_002",
+  "category": "arch",
+  "concept": "Ribbed shell + Double hump",
+  "volume_mm3": 104168.378,
+  "triangles": 2428,
+  "plan_novelty": 0.45935,
+  "cheek": 4,
+  "step": "dataset/arch/V3_arch_002.step",
+  "stl": "dataset/arch/V3_arch_002.stl",
+  "sketch": "Sketches/V3_arch_002.svg",
+  "plan": "Plans/V3_arch_002.json"
+}

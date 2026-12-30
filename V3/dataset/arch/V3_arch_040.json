@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_040",
+  "category": "arch",
+  "concept": "Study 21 + Center keel",
+  "volume_mm3": 107657.162,
+  "triangles": 2480,
+  "plan_novelty": 0.22288,
+  "cheek": 6,
+  "step": "dataset/arch/V3_arch_040.step",
+  "stl": "dataset/arch/V3_arch_040.stl",
+  "sketch": "Sketches/V3_arch_040.svg",
+  "plan": "Plans/V3_arch_040.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_150",
+  "category": "arch",
+  "concept": "Unequal spans + Tied span",
+  "volume_mm3": 99171.903,
+  "triangles": 2596,
+  "plan_novelty": 0.16023,
+  "cheek": 6,
+  "step": "dataset/arch/V3_arch_150.step",
+  "stl": "dataset/arch/V3_arch_150.stl",
+  "sketch": "Sketches/V3_arch_150.svg",
+  "plan": "Plans/V3_arch_150.json"
+}

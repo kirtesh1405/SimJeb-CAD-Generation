@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_178",
+  "category": "arch",
+  "concept": "Parallel vaults + Study 21",
+  "volume_mm3": 104073.857,
+  "triangles": 2364,
+  "plan_novelty": 0.15246,
+  "cheek": 2,
+  "step": "dataset/arch/V3_arch_178.step",
+  "stl": "dataset/arch/V3_arch_178.stl",
+  "sketch": "Sketches/V3_arch_178.svg",
+  "plan": "Plans/V3_arch_178.json"
+}

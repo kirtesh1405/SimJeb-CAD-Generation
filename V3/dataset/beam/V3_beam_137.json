@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_137",
+  "category": "beam",
+  "concept": "Alternating brace + Outrigger",
+  "volume_mm3": 72097.708,
+  "triangles": 2332,
+  "plan_novelty": 0.23703,
+  "cheek": 1,
+  "step": "dataset/beam/V3_beam_137.step",
+  "stl": "dataset/beam/V3_beam_137.stl",
+  "sketch": "Sketches/V3_beam_137.svg",
+  "plan": "Plans/V3_beam_137.json"
+}

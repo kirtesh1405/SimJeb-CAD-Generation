@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_059",
+  "category": "other",
+  "concept": "Study 28 + Study 22",
+  "volume_mm3": 76300.748,
+  "triangles": 2532,
+  "plan_novelty": 0.30679,
+  "cheek": 0,
+  "step": "dataset/other/V3_other_059.step",
+  "stl": "dataset/other/V3_other_059.stl",
+  "sketch": "Sketches/V3_other_059.svg",
+  "plan": "Plans/V3_other_059.json"
+}

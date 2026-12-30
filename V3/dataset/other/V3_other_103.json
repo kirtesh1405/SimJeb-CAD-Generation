@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_103",
+  "category": "other",
+  "concept": "Offset halo + Annular hub",
+  "volume_mm3": 64867.439,
+  "triangles": 2516,
+  "plan_novelty": 0.28321,
+  "cheek": 7,
+  "step": "dataset/other/V3_other_103.step",
+  "stl": "dataset/other/V3_other_103.stl",
+  "sketch": "Sketches/V3_other_103.svg",
+  "plan": "Plans/V3_other_103.json"
+}

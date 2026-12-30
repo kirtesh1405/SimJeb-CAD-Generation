@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_023",
+  "category": "block",
+  "concept": "Twin towers + Split wedge",
+  "volume_mm3": 145362.584,
+  "triangles": 2304,
+  "plan_novelty": 0.21696,
+  "cheek": 2,
+  "step": "dataset/block/V3_block_023.step",
+  "stl": "dataset/block/V3_block_023.stl",
+  "sketch": "Sketches/V3_block_023.svg",
+  "plan": "Plans/V3_block_023.json"
+}

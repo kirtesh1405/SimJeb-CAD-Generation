@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_036",
+  "category": "flat",
+  "concept": "Twin bays + Sail plate",
+  "volume_mm3": 90737.607,
+  "triangles": 2324,
+  "plan_novelty": 0.20545,
+  "cheek": 2,
+  "step": "dataset/flat/V3_flat_036.step",
+  "stl": "dataset/flat/V3_flat_036.stl",
+  "sketch": "Sketches/V3_flat_036.svg",
+  "plan": "Plans/V3_flat_036.json"
+}

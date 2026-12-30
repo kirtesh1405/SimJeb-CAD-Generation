@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_143",
+  "category": "butterfly",
+  "concept": "Lacewing + Wing veins",
+  "volume_mm3": 86647.112,
+  "triangles": 2376,
+  "plan_novelty": 0.17685,
+  "cheek": 7,
+  "step": "dataset/butterfly/V3_butterfly_143.step",
+  "stl": "dataset/butterfly/V3_butterfly_143.stl",
+  "sketch": "Sketches/V3_butterfly_143.svg",
+  "plan": "Plans/V3_butterfly_143.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_009",
+  "category": "beam",
+  "concept": "Tied bow + Split ladder",
+  "volume_mm3": 82234.744,
+  "triangles": 2380,
+  "plan_novelty": 0.36892,
+  "cheek": 5,
+  "step": "dataset/beam/V3_beam_009.step",
+  "stl": "dataset/beam/V3_beam_009.stl",
+  "sketch": "Sketches/V3_beam_009.svg",
+  "plan": "Plans/V3_beam_009.json"
+}

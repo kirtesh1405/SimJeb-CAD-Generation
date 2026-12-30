@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_004",
+  "category": "block",
+  "concept": "Cast elbow + Diamond pedestal",
+  "volume_mm3": 89645.868,
+  "triangles": 2296,
+  "plan_novelty": 0.34516,
+  "cheek": 1,
+  "step": "dataset/block/V3_block_004.step",
+  "stl": "dataset/block/V3_block_004.stl",
+  "sketch": "Sketches/V3_block_004.svg",
+  "plan": "Plans/V3_block_004.json"
+}

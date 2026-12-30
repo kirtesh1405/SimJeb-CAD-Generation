@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_074",
+  "category": "block",
+  "concept": "Twin towers + Cast elbow",
+  "volume_mm3": 94651.939,
+  "triangles": 2288,
+  "plan_novelty": 0.15356,
+  "cheek": 1,
+  "step": "dataset/block/V3_block_074.step",
+  "stl": "dataset/block/V3_block_074.stl",
+  "sketch": "Sketches/V3_block_074.svg",
+  "plan": "Plans/V3_block_074.json"
+}

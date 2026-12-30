@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_182",
+  "category": "beam",
+  "concept": "Scissor frame + Cantilever comb",
+  "volume_mm3": 74545.355,
+  "triangles": 2296,
+  "plan_novelty": 0.22034,
+  "cheek": 1,
+  "step": "dataset/beam/V3_beam_182.step",
+  "stl": "dataset/beam/V3_beam_182.stl",
+  "sketch": "Sketches/V3_beam_182.svg",
+  "plan": "Plans/V3_beam_182.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_097",
+  "category": "block",
+  "concept": "Offset spine + Twin trenches",
+  "volume_mm3": 137401.633,
+  "triangles": 2252,
+  "plan_novelty": 0.14152,
+  "cheek": 7,
+  "step": "dataset/block/V3_block_097.step",
+  "stl": "dataset/block/V3_block_097.stl",
+  "sketch": "Sketches/V3_block_097.svg",
+  "plan": "Plans/V3_block_097.json"
+}

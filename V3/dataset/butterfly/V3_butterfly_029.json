@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_029",
+  "category": "butterfly",
+  "concept": "Split feathers + Study 27",
+  "volume_mm3": 77619.967,
+  "triangles": 2264,
+  "plan_novelty": 0.24124,
+  "cheek": 0,
+  "step": "dataset/butterfly/V3_butterfly_029.step",
+  "stl": "dataset/butterfly/V3_butterfly_029.stl",
+  "sketch": "Sketches/V3_butterfly_029.svg",
+  "plan": "Plans/V3_butterfly_029.json"
+}

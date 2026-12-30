@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_170",
+  "category": "butterfly",
+  "concept": "Reverse sweep + Two stage wing",
+  "volume_mm3": 96977.41,
+  "triangles": 2332,
+  "plan_novelty": 0.16907,
+  "cheek": 7,
+  "step": "dataset/butterfly/V3_butterfly_170.step",
+  "stl": "dataset/butterfly/V3_butterfly_170.stl",
+  "sketch": "Sketches/V3_butterfly_170.svg",
+  "plan": "Plans/V3_butterfly_170.json"
+}

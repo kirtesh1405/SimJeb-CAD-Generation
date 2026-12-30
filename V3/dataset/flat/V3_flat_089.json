@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_089",
+  "category": "flat",
+  "concept": "Crowned slot + Hexagonal deck",
+  "volume_mm3": 78935.261,
+  "triangles": 2300,
+  "plan_novelty": 0.16575,
+  "cheek": 6,
+  "step": "dataset/flat/V3_flat_089.step",
+  "stl": "dataset/flat/V3_flat_089.stl",
+  "sketch": "Sketches/V3_flat_089.svg",
+  "plan": "Plans/V3_flat_089.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_019",
+  "category": "beam",
+  "concept": "Study 29 + Vierendeel",
+  "volume_mm3": 77275.476,
+  "triangles": 2396,
+  "plan_novelty": 0.33466,
+  "cheek": 1,
+  "step": "dataset/beam/V3_beam_019.step",
+  "stl": "dataset/beam/V3_beam_019.stl",
+  "sketch": "Sketches/V3_beam_019.svg",
+  "plan": "Plans/V3_beam_019.json"
+}

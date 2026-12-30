@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_083",
+  "category": "block",
+  "concept": "Deep channel + Twin towers",
+  "volume_mm3": 133391.479,
+  "triangles": 2288,
+  "plan_novelty": 0.14983,
+  "cheek": 6,
+  "step": "dataset/block/V3_block_083.step",
+  "stl": "dataset/block/V3_block_083.stl",
+  "sketch": "Sketches/V3_block_083.svg",
+  "plan": "Plans/V3_block_083.json"
+}

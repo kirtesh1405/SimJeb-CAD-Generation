@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_149",
+  "category": "beam",
+  "concept": "Woven rails + Vierendeel",
+  "volume_mm3": 84364.417,
+  "triangles": 2328,
+  "plan_novelty": 0.23276,
+  "cheek": 0,
+  "step": "dataset/beam/V3_beam_149.step",
+  "stl": "dataset/beam/V3_beam_149.stl",
+  "sketch": "Sketches/V3_beam_149.svg",
+  "plan": "Plans/V3_beam_149.json"
+}

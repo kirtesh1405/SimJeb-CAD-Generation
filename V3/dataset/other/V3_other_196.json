@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_196",
+  "category": "other",
+  "concept": "Annular hub + Trefoil",
+  "volume_mm3": 69800.672,
+  "triangles": 2544,
+  "plan_novelty": 0.25465,
+  "cheek": 1,
+  "step": "dataset/other/V3_other_196.step",
+  "stl": "dataset/other/V3_other_196.stl",
+  "sketch": "Sketches/V3_other_196.svg",
+  "plan": "Plans/V3_other_196.json"
+}

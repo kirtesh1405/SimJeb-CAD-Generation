@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_188",
+  "category": "other",
+  "concept": "Study 30 + Zigzag loop",
+  "volume_mm3": 80171.381,
+  "triangles": 2412,
+  "plan_novelty": 0.25662,
+  "cheek": 1,
+  "step": "dataset/other/V3_other_188.step",
+  "stl": "dataset/other/V3_other_188.stl",
+  "sketch": "Sketches/V3_other_188.svg",
+  "plan": "Plans/V3_other_188.json"
+}

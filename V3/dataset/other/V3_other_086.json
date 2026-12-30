@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_086",
+  "category": "other",
+  "concept": "Offset halo + Chain drive",
+  "volume_mm3": 80168.279,
+  "triangles": 2544,
+  "plan_novelty": 0.29209,
+  "cheek": 6,
+  "step": "dataset/other/V3_other_086.step",
+  "stl": "dataset/other/V3_other_086.stl",
+  "sketch": "Sketches/V3_other_086.svg",
+  "plan": "Plans/V3_other_086.json"
+}

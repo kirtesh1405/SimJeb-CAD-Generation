@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_146",
+  "category": "arch",
+  "concept": "Low bow + Unequal spans",
+  "volume_mm3": 84537.273,
+  "triangles": 2476,
+  "plan_novelty": 0.16114,
+  "cheek": 7,
+  "step": "dataset/arch/V3_arch_146.step",
+  "stl": "dataset/arch/V3_arch_146.stl",
+  "sketch": "Sketches/V3_arch_146.svg",
+  "plan": "Plans/V3_arch_146.json"
+}

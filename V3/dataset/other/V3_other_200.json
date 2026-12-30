@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_200",
+  "category": "other",
+  "concept": "Chain drive + Orbit",
+  "volume_mm3": 77941.902,
+  "triangles": 2536,
+  "plan_novelty": 0.25323,
+  "cheek": 1,
+  "step": "dataset/other/V3_other_200.step",
+  "stl": "dataset/other/V3_other_200.stl",
+  "sketch": "Sketches/V3_other_200.svg",
+  "plan": "Plans/V3_other_200.json"
+}

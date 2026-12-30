@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_162",
+  "category": "beam",
+  "concept": "Warren truss + Crossed ties",
+  "volume_mm3": 84752.706,
+  "triangles": 2308,
+  "plan_novelty": 0.22755,
+  "cheek": 3,
+  "step": "dataset/beam/V3_beam_162.step",
+  "stl": "dataset/beam/V3_beam_162.stl",
+  "sketch": "Sketches/V3_beam_162.svg",
+  "plan": "Plans/V3_beam_162.json"
+}

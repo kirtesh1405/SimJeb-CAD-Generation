@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_041",
+  "category": "beam",
+  "concept": "Single elbow + Study 29",
+  "volume_mm3": 74621.681,
+  "triangles": 2252,
+  "plan_novelty": 0.29575,
+  "cheek": 6,
+  "step": "dataset/beam/V3_beam_041.step",
+  "stl": "dataset/beam/V3_beam_041.stl",
+  "sketch": "Sketches/V3_beam_041.svg",
+  "plan": "Plans/V3_beam_041.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_069",
+  "category": "block",
+  "concept": "Twin towers + Central pier",
+  "volume_mm3": 140188.848,
+  "triangles": 2264,
+  "plan_novelty": 0.15549,
+  "cheek": 4,
+  "step": "dataset/block/V3_block_069.step",
+  "stl": "dataset/block/V3_block_069.stl",
+  "sketch": "Sketches/V3_block_069.svg",
+  "plan": "Plans/V3_block_069.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_090",
+  "category": "beam",
+  "concept": "Offset mast + Inverted fan",
+  "volume_mm3": 62106.672,
+  "triangles": 2244,
+  "plan_novelty": 0.2572,
+  "cheek": 1,
+  "step": "dataset/beam/V3_beam_090.step",
+  "stl": "dataset/beam/V3_beam_090.stl",
+  "sketch": "Sketches/V3_beam_090.svg",
+  "plan": "Plans/V3_beam_090.json"
+}

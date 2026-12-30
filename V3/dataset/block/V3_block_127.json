@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_127",
+  "category": "block",
+  "concept": "Central pier + Bastion",
+  "volume_mm3": 121408.49,
+  "triangles": 2184,
+  "plan_novelty": 0.127,
+  "cheek": 0,
+  "step": "dataset/block/V3_block_127.step",
+  "stl": "dataset/block/V3_block_127.stl",
+  "sketch": "Sketches/V3_block_127.svg",
+  "plan": "Plans/V3_block_127.json"
+}

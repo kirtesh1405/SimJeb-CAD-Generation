@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_161",
+  "category": "beam",
+  "concept": "Spider + Alternating brace",
+  "volume_mm3": 71943.32,
+  "triangles": 2296,
+  "plan_novelty": 0.2279,
+  "cheek": 3,
+  "step": "dataset/beam/V3_beam_161.step",
+  "stl": "dataset/beam/V3_beam_161.stl",
+  "sketch": "Sketches/V3_beam_161.svg",
+  "plan": "Plans/V3_beam_161.json"
+}

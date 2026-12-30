@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_065",
+  "category": "arch",
+  "concept": "Double hump + Tied span",
+  "volume_mm3": 96164.286,
+  "triangles": 2600,
+  "plan_novelty": 0.19828,
+  "cheek": 7,
+  "step": "dataset/arch/V3_arch_065.step",
+  "stl": "dataset/arch/V3_arch_065.stl",
+  "sketch": "Sketches/V3_arch_065.svg",
+  "plan": "Plans/V3_arch_065.json"
+}

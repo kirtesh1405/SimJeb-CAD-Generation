@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_195",
+  "category": "other",
+  "concept": "S bend + Pinwheel",
+  "volume_mm3": 72776.08,
+  "triangles": 2392,
+  "plan_novelty": 0.2555,
+  "cheek": 1,
+  "step": "dataset/other/V3_other_195.step",
+  "stl": "dataset/other/V3_other_195.stl",
+  "sketch": "Sketches/V3_other_195.svg",
+  "plan": "Plans/V3_other_195.json"
+}

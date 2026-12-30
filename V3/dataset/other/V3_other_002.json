@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_002",
+  "category": "other",
+  "concept": "Zigzag loop + Greek key",
+  "volume_mm3": 89745.994,
+  "triangles": 2304,
+  "plan_novelty": 0.5076,
+  "cheek": 3,
+  "step": "dataset/other/V3_other_002.step",
+  "stl": "dataset/other/V3_other_002.stl",
+  "sketch": "Sketches/V3_other_002.svg",
+  "plan": "Plans/V3_other_002.json"
+}

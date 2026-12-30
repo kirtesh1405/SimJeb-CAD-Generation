@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_128",
+  "category": "butterfly",
+  "concept": "Tied waist + Study 24",
+  "volume_mm3": 71536.127,
+  "triangles": 2284,
+  "plan_novelty": 0.18097,
+  "cheek": 7,
+  "step": "dataset/butterfly/V3_butterfly_128.step",
+  "stl": "dataset/butterfly/V3_butterfly_128.stl",
+  "sketch": "Sketches/V3_butterfly_128.svg",
+  "plan": "Plans/V3_butterfly_128.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_136",
+  "category": "block",
+  "concept": "Twin towers + Study 21",
+  "volume_mm3": 107061.463,
+  "triangles": 2316,
+  "plan_novelty": 0.12339,
+  "cheek": 3,
+  "step": "dataset/block/V3_block_136.step",
+  "stl": "dataset/block/V3_block_136.stl",
+  "sketch": "Sketches/V3_block_136.svg",
+  "plan": "Plans/V3_block_136.json"
+}

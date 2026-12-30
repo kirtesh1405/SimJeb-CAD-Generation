@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_049",
+  "category": "other",
+  "concept": "Cross lattice + Twin oars",
+  "volume_mm3": 80117.979,
+  "triangles": 2376,
+  "plan_novelty": 0.31631,
+  "cheek": 4,
+  "step": "dataset/other/V3_other_049.step",
+  "stl": "dataset/other/V3_other_049.stl",
+  "sketch": "Sketches/V3_other_049.svg",
+  "plan": "Plans/V3_other_049.json"
+}

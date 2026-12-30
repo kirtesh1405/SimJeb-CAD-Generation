@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_166",
+  "category": "beam",
+  "concept": "Scissor frame + Study 29",
+  "volume_mm3": 86708.938,
+  "triangles": 2348,
+  "plan_novelty": 0.22538,
+  "cheek": 6,
+  "step": "dataset/beam/V3_beam_166.step",
+  "stl": "dataset/beam/V3_beam_166.stl",
+  "sketch": "Sketches/V3_beam_166.svg",
+  "plan": "Plans/V3_beam_166.json"
+}

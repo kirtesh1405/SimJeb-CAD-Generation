@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_177",
+  "category": "other",
+  "concept": "Zigzag loop + Polygon wheel",
+  "volume_mm3": 77330.554,
+  "triangles": 2364,
+  "plan_novelty": 0.25973,
+  "cheek": 7,
+  "step": "dataset/other/V3_other_177.step",
+  "stl": "dataset/other/V3_other_177.stl",
+  "sketch": "Sketches/V3_other_177.svg",
+  "plan": "Plans/V3_other_177.json"
+}

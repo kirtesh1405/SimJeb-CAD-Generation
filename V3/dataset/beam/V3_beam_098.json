@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_098",
+  "category": "beam",
+  "concept": "Split ladder + Alternating brace",
+  "volume_mm3": 77305.478,
+  "triangles": 2392,
+  "plan_novelty": 0.25461,
+  "cheek": 7,
+  "step": "dataset/beam/V3_beam_098.step",
+  "stl": "dataset/beam/V3_beam_098.stl",
+  "sketch": "Sketches/V3_beam_098.svg",
+  "plan": "Plans/V3_beam_098.json"
+}

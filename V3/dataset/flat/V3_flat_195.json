@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_195",
+  "category": "flat",
+  "concept": "Study 23 + Hourglass plate",
+  "volume_mm3": 83674.021,
+  "triangles": 2188,
+  "plan_novelty": 0.12581,
+  "cheek": 0,
+  "step": "dataset/flat/V3_flat_195.step",
+  "stl": "dataset/flat/V3_flat_195.stl",
+  "sketch": "Sketches/V3_flat_195.svg",
+  "plan": "Plans/V3_flat_195.json"
+}

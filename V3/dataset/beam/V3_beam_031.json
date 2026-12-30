@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_031",
+  "category": "beam",
+  "concept": "Alternating brace + Double Y",
+  "volume_mm3": 78152.899,
+  "triangles": 2304,
+  "plan_novelty": 0.30426,
+  "cheek": 6,
+  "step": "dataset/beam/V3_beam_031.step",
+  "stl": "dataset/beam/V3_beam_031.stl",
+  "sketch": "Sketches/V3_beam_031.svg",
+  "plan": "Plans/V3_beam_031.json"
+}

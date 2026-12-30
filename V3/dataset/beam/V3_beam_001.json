@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_001",
+  "category": "beam",
+  "concept": "K truss + Scissor frame",
+  "volume_mm3": 77901.769,
+  "triangles": 2328,
+  "plan_novelty": 1.0,
+  "cheek": 6,
+  "step": "dataset/beam/V3_beam_001.step",
+  "stl": "dataset/beam/V3_beam_001.stl",
+  "sketch": "Sketches/V3_beam_001.svg",
+  "plan": "Plans/V3_beam_001.json"
+}

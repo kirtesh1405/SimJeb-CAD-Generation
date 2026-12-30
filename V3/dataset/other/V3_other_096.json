@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_096",
+  "category": "other",
+  "concept": "Tuning fork + Pinwheel",
+  "volume_mm3": 70921.679,
+  "triangles": 2368,
+  "plan_novelty": 0.28592,
+  "cheek": 3,
+  "step": "dataset/other/V3_other_096.step",
+  "stl": "dataset/other/V3_other_096.stl",
+  "sketch": "Sketches/V3_other_096.svg",
+  "plan": "Plans/V3_other_096.json"
+}

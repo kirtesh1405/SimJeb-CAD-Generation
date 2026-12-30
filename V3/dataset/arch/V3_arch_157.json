@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_157",
+  "category": "arch",
+  "concept": "Tied span + Study 22",
+  "volume_mm3": 96517.556,
+  "triangles": 2592,
+  "plan_novelty": 0.15772,
+  "cheek": 5,
+  "step": "dataset/arch/V3_arch_157.step",
+  "stl": "dataset/arch/V3_arch_157.stl",
+  "sketch": "Sketches/V3_arch_157.svg",
+  "plan": "Plans/V3_arch_157.json"
+}

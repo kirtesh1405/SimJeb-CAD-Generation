@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_174",
+  "category": "block",
+  "concept": "Portal block + Study 22",
+  "volume_mm3": 107394.612,
+  "triangles": 2408,
+  "plan_novelty": 0.11139,
+  "cheek": 2,
+  "step": "dataset/block/V3_block_174.step",
+  "stl": "dataset/block/V3_block_174.stl",
+  "sketch": "Sketches/V3_block_174.svg",
+  "plan": "Plans/V3_block_174.json"
+}

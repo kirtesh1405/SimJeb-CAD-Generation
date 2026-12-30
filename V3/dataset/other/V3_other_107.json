@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_107",
+  "category": "other",
+  "concept": "Study 30 + S bend",
+  "volume_mm3": 77075.078,
+  "triangles": 2452,
+  "plan_novelty": 0.28228,
+  "cheek": 5,
+  "step": "dataset/other/V3_other_107.step",
+  "stl": "dataset/other/V3_other_107.stl",
+  "sketch": "Sketches/V3_other_107.svg",
+  "plan": "Plans/V3_other_107.json"
+}

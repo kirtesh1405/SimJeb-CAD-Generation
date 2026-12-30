@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_080",
+  "category": "arch",
+  "concept": "Open arcade + Study 25",
+  "volume_mm3": 91747.402,
+  "triangles": 2500,
+  "plan_novelty": 0.18927,
+  "cheek": 1,
+  "step": "dataset/arch/V3_arch_080.step",
+  "stl": "dataset/arch/V3_arch_080.stl",
+  "sketch": "Sketches/V3_arch_080.svg",
+  "plan": "Plans/V3_arch_080.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_097",
+  "category": "other",
+  "concept": "Honeycomb + Offset halo",
+  "volume_mm3": 73492.691,
+  "triangles": 2448,
+  "plan_novelty": 0.28559,
+  "cheek": 3,
+  "step": "dataset/other/V3_other_097.step",
+  "stl": "dataset/other/V3_other_097.stl",
+  "sketch": "Sketches/V3_other_097.svg",
+  "plan": "Plans/V3_other_097.json"
+}

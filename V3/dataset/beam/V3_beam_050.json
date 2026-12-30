@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_050",
+  "category": "beam",
+  "concept": "Study 30 + Spider",
+  "volume_mm3": 71384.31,
+  "triangles": 2304,
+  "plan_novelty": 0.2874,
+  "cheek": 1,
+  "step": "dataset/beam/V3_beam_050.step",
+  "stl": "dataset/beam/V3_beam_050.stl",
+  "sketch": "Sketches/V3_beam_050.svg",
+  "plan": "Plans/V3_beam_050.json"
+}

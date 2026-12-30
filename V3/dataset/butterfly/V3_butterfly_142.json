@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_142",
+  "category": "butterfly",
+  "concept": "Two stage wing + Study 29",
+  "volume_mm3": 98100.612,
+  "triangles": 2348,
+  "plan_novelty": 0.17698,
+  "cheek": 2,
+  "step": "dataset/butterfly/V3_butterfly_142.step",
+  "stl": "dataset/butterfly/V3_butterfly_142.stl",
+  "sketch": "Sketches/V3_butterfly_142.svg",
+  "plan": "Plans/V3_butterfly_142.json"
+}

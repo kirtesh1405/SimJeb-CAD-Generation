@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_045",
+  "category": "flat",
+  "concept": "Split tail + Hexagonal deck",
+  "volume_mm3": 76231.259,
+  "triangles": 2304,
+  "plan_novelty": 0.198,
+  "cheek": 1,
+  "step": "dataset/flat/V3_flat_045.step",
+  "stl": "dataset/flat/V3_flat_045.stl",
+  "sketch": "Sketches/V3_flat_045.svg",
+  "plan": "Plans/V3_flat_045.json"
+}

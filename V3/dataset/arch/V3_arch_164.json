@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_164",
+  "category": "arch",
+  "concept": "Lancet + Open arcade",
+  "volume_mm3": 88756.643,
+  "triangles": 2606,
+  "plan_novelty": 0.15634,
+  "cheek": 4,
+  "step": "dataset/arch/V3_arch_164.step",
+  "stl": "dataset/arch/V3_arch_164.stl",
+  "sketch": "Sketches/V3_arch_164.svg",
+  "plan": "Plans/V3_arch_164.json"
+}

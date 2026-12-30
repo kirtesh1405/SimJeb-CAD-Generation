@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_039",
+  "category": "arch",
+  "concept": "Tied span + Roman vault",
+  "volume_mm3": 91888.543,
+  "triangles": 2580,
+  "plan_novelty": 0.22367,
+  "cheek": 7,
+  "step": "dataset/arch/V3_arch_039.step",
+  "stl": "dataset/arch/V3_arch_039.stl",
+  "sketch": "Sketches/V3_arch_039.svg",
+  "plan": "Plans/V3_arch_039.json"
+}

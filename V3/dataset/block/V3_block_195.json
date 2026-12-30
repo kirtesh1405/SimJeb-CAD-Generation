@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_195",
+  "category": "block",
+  "concept": "Study 28 + Helical step",
+  "volume_mm3": 122031.509,
+  "triangles": 2336,
+  "plan_novelty": 0.10627,
+  "cheek": 2,
+  "step": "dataset/block/V3_block_195.step",
+  "stl": "dataset/block/V3_block_195.stl",
+  "sketch": "Sketches/V3_block_195.svg",
+  "plan": "Plans/V3_block_195.json"
+}

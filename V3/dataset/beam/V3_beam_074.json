@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_074",
+  "category": "beam",
+  "concept": "Warren truss + Vierendeel",
+  "volume_mm3": 78641.47,
+  "triangles": 2440,
+  "plan_novelty": 0.26803,
+  "cheek": 7,
+  "step": "dataset/beam/V3_beam_074.step",
+  "stl": "dataset/beam/V3_beam_074.stl",
+  "sketch": "Sketches/V3_beam_074.svg",
+  "plan": "Plans/V3_beam_074.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_093",
+  "category": "arch",
+  "concept": "Sawtooth bridge + Study 24",
+  "volume_mm3": 91939.594,
+  "triangles": 2428,
+  "plan_novelty": 0.18073,
+  "cheek": 3,
+  "step": "dataset/arch/V3_arch_093.step",
+  "stl": "dataset/arch/V3_arch_093.stl",
+  "sketch": "Sketches/V3_arch_093.svg",
+  "plan": "Plans/V3_arch_093.json"
+}

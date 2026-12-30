@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_127",
+  "category": "arch",
+  "concept": "Forked apex + Open arcade",
+  "volume_mm3": 96224.097,
+  "triangles": 2558,
+  "plan_novelty": 0.16977,
+  "cheek": 6,
+  "step": "dataset/arch/V3_arch_127.step",
+  "stl": "dataset/arch/V3_arch_127.stl",
+  "sketch": "Sketches/V3_arch_127.svg",
+  "plan": "Plans/V3_arch_127.json"
+}

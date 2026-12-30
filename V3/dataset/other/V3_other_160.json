@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_160",
+  "category": "other",
+  "concept": "Bypass loop + Windmill",
+  "volume_mm3": 84334.529,
+  "triangles": 2452,
+  "plan_novelty": 0.26483,
+  "cheek": 3,
+  "step": "dataset/other/V3_other_160.step",
+  "stl": "dataset/other/V3_other_160.stl",
+  "sketch": "Sketches/V3_other_160.svg",
+  "plan": "Plans/V3_other_160.json"
+}

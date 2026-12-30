@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_155",
+  "category": "arch",
+  "concept": "High shoulder + Forked apex",
+  "volume_mm3": 87920.493,
+  "triangles": 2564,
+  "plan_novelty": 0.15831,
+  "cheek": 2,
+  "step": "dataset/arch/V3_arch_155.step",
+  "stl": "dataset/arch/V3_arch_155.stl",
+  "sketch": "Sketches/V3_arch_155.svg",
+  "plan": "Plans/V3_arch_155.json"
+}

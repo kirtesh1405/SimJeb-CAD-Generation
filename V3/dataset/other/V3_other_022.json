@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_022",
+  "category": "other",
+  "concept": "Study 24 + Windmill",
+  "volume_mm3": 75679.739,
+  "triangles": 2380,
+  "plan_novelty": 0.34542,
+  "cheek": 6,
+  "step": "dataset/other/V3_other_022.step",
+  "stl": "dataset/other/V3_other_022.stl",
+  "sketch": "Sketches/V3_other_022.svg",
+  "plan": "Plans/V3_other_022.json"
+}

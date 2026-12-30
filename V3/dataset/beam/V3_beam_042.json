@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_042",
+  "category": "beam",
+  "concept": "Scissor frame + Single elbow",
+  "volume_mm3": 73199.1,
+  "triangles": 2300,
+  "plan_novelty": 0.29377,
+  "cheek": 5,
+  "step": "dataset/beam/V3_beam_042.step",
+  "stl": "dataset/beam/V3_beam_042.stl",
+  "sketch": "Sketches/V3_beam_042.svg",
+  "plan": "Plans/V3_beam_042.json"
+}

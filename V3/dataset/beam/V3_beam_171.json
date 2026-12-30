@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_171",
+  "category": "beam",
+  "concept": "Double Y + K truss",
+  "volume_mm3": 73097.883,
+  "triangles": 2280,
+  "plan_novelty": 0.22468,
+  "cheek": 5,
+  "step": "dataset/beam/V3_beam_171.step",
+  "stl": "dataset/beam/V3_beam_171.stl",
+  "sketch": "Sketches/V3_beam_171.svg",
+  "plan": "Plans/V3_beam_171.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_179",
+  "category": "arch",
+  "concept": "Bent arch + Study 25",
+  "volume_mm3": 84071.611,
+  "triangles": 2512,
+  "plan_novelty": 0.15238,
+  "cheek": 4,
+  "step": "dataset/arch/V3_arch_179.step",
+  "stl": "dataset/arch/V3_arch_179.stl",
+  "sketch": "Sketches/V3_arch_179.svg",
+  "plan": "Plans/V3_arch_179.json"
+}

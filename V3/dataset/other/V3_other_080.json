@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_080",
+  "category": "other",
+  "concept": "Twin oars + Pinwheel",
+  "volume_mm3": 74536.42,
+  "triangles": 2356,
+  "plan_novelty": 0.29476,
+  "cheek": 2,
+  "step": "dataset/other/V3_other_080.step",
+  "stl": "dataset/other/V3_other_080.stl",
+  "sketch": "Sketches/V3_other_080.svg",
+  "plan": "Plans/V3_other_080.json"
+}

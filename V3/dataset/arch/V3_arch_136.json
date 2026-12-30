@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_136",
+  "category": "arch",
+  "concept": "Low bow + Twin lancets",
+  "volume_mm3": 92432.279,
+  "triangles": 2464,
+  "plan_novelty": 0.16527,
+  "cheek": 5,
+  "step": "dataset/arch/V3_arch_136.step",
+  "stl": "dataset/arch/V3_arch_136.stl",
+  "sketch": "Sketches/V3_arch_136.svg",
+  "plan": "Plans/V3_arch_136.json"
+}

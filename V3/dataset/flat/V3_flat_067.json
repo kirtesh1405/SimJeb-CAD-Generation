@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_067",
+  "category": "flat",
+  "concept": "Hourglass plate + Hexagonal deck",
+  "volume_mm3": 73921.119,
+  "triangles": 2284,
+  "plan_novelty": 0.1765,
+  "cheek": 1,
+  "step": "dataset/flat/V3_flat_067.step",
+  "stl": "dataset/flat/V3_flat_067.stl",
+  "sketch": "Sketches/V3_flat_067.svg",
+  "plan": "Plans/V3_flat_067.json"
+}

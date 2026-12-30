@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_191",
+  "category": "arch",
+  "concept": "Forked apex + Flying buttress",
+  "volume_mm3": 92403.113,
+  "triangles": 2432,
+  "plan_novelty": 0.14956,
+  "cheek": 1,
+  "step": "dataset/arch/V3_arch_191.step",
+  "stl": "dataset/arch/V3_arch_191.stl",
+  "sketch": "Sketches/V3_arch_191.svg",
+  "plan": "Plans/V3_arch_191.json"
+}

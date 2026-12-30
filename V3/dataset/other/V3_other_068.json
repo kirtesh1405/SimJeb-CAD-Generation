@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_068",
+  "category": "other",
+  "concept": "Annular hub + Greek key",
+  "volume_mm3": 73278.654,
+  "triangles": 2400,
+  "plan_novelty": 0.30073,
+  "cheek": 1,
+  "step": "dataset/other/V3_other_068.step",
+  "stl": "dataset/other/V3_other_068.stl",
+  "sketch": "Sketches/V3_other_068.svg",
+  "plan": "Plans/V3_other_068.json"
+}

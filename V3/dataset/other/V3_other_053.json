@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_053",
+  "category": "other",
+  "concept": "Study 22 + Offset halo",
+  "volume_mm3": 78085.837,
+  "triangles": 2532,
+  "plan_novelty": 0.31421,
+  "cheek": 2,
+  "step": "dataset/other/V3_other_053.step",
+  "stl": "dataset/other/V3_other_053.stl",
+  "sketch": "Sketches/V3_other_053.svg",
+  "plan": "Plans/V3_other_053.json"
+}

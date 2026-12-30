@@ -1,0 +1,13 @@
+{
+  "id": "V3_other_024",
+  "category": "other",
+  "concept": "Honeycomb + Tuning fork",
+  "volume_mm3": 77669.647,
+  "triangles": 2364,
+  "plan_novelty": 0.34009,
+  "cheek": 2,
+  "step": "dataset/other/V3_other_024.step",
+  "stl": "dataset/other/V3_other_024.stl",
+  "sketch": "Sketches/V3_other_024.svg",
+  "plan": "Plans/V3_other_024.json"
+}

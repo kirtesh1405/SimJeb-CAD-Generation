@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_187",
+  "category": "arch",
+  "concept": "Split radius + Center keel",
+  "volume_mm3": 92172.347,
+  "triangles": 2456,
+  "plan_novelty": 0.1512,
+  "cheek": 3,
+  "step": "dataset/arch/V3_arch_187.step",
+  "stl": "dataset/arch/V3_arch_187.stl",
+  "sketch": "Sketches/V3_arch_187.svg",
+  "plan": "Plans/V3_arch_187.json"
+}

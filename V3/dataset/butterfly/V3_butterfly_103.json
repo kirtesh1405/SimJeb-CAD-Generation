@@ -1,0 +1,13 @@
+{
+  "id": "V3_butterfly_103",
+  "category": "butterfly",
+  "concept": "Lobed tips + Lacewing",
+  "volume_mm3": 80215.542,
+  "triangles": 2372,
+  "plan_novelty": 0.18979,
+  "cheek": 7,
+  "step": "dataset/butterfly/V3_butterfly_103.step",
+  "stl": "dataset/butterfly/V3_butterfly_103.stl",
+  "sketch": "Sketches/V3_butterfly_103.svg",
+  "plan": "Plans/V3_butterfly_103.json"
+}

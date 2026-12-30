@@ -1,0 +1,13 @@
+{
+  "id": "V3_beam_094",
+  "category": "beam",
+  "concept": "Inverted fan + Woven rails",
+  "volume_mm3": 71455.885,
+  "triangles": 2296,
+  "plan_novelty": 0.25595,
+  "cheek": 4,
+  "step": "dataset/beam/V3_beam_094.step",
+  "stl": "dataset/beam/V3_beam_094.stl",
+  "sketch": "Sketches/V3_beam_094.svg",
+  "plan": "Plans/V3_beam_094.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_arch_034",
+  "category": "arch",
+  "concept": "Double hump + Bent arch",
+  "volume_mm3": 98162.737,
+  "triangles": 2512,
+  "plan_novelty": 0.22738,
+  "cheek": 1,
+  "step": "dataset/arch/V3_arch_034.step",
+  "stl": "dataset/arch/V3_arch_034.stl",
+  "sketch": "Sketches/V3_arch_034.svg",
+  "plan": "Plans/V3_arch_034.json"
+}

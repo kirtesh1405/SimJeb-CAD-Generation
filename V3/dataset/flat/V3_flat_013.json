@@ -1,0 +1,13 @@
+{
+  "id": "V3_flat_013",
+  "category": "flat",
+  "concept": "Twin bays + Study 30",
+  "volume_mm3": 84639.224,
+  "triangles": 2300,
+  "plan_novelty": 0.24753,
+  "cheek": 5,
+  "step": "dataset/flat/V3_flat_013.step",
+  "stl": "dataset/flat/V3_flat_013.stl",
+  "sketch": "Sketches/V3_flat_013.svg",
+  "plan": "Plans/V3_flat_013.json"
+}

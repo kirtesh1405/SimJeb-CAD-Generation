@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_068",
+  "category": "block",
+  "concept": "Twin towers + Bastion",
+  "volume_mm3": 102829.618,
+  "triangles": 2336,
+  "plan_novelty": 0.15557,
+  "cheek": 7,
+  "step": "dataset/block/V3_block_068.step",
+  "stl": "dataset/block/V3_block_068.stl",
+  "sketch": "Sketches/V3_block_068.svg",
+  "plan": "Plans/V3_block_068.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_076",
+  "category": "block",
+  "concept": "Twin trenches + Deep channel",
+  "volume_mm3": 129748.072,
+  "triangles": 2304,
+  "plan_novelty": 0.15283,
+  "cheek": 7,
+  "step": "dataset/block/V3_block_076.step",
+  "stl": "dataset/block/V3_block_076.stl",
+  "sketch": "Sketches/V3_block_076.svg",
+  "plan": "Plans/V3_block_076.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "V3_block_030",
+  "category": "block",
+  "concept": "Split wedge + Study 23",
+  "volume_mm3": 94497.907,
+  "triangles": 2304,
+  "plan_novelty": 0.20822,
+  "cheek": 0,
+  "step": "dataset/block/V3_block_030.step",
+  "stl": "dataset/block/V3_block_030.stl",
+  "sketch": "Sketches/V3_block_030.svg",
+  "plan": "Plans/V3_block_030.json"
+}
